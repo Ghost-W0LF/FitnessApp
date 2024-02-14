@@ -41,18 +41,24 @@ class InfoAlertDialog extends StackedView<InfoAlertDialogModel> {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(
-                        request.title!,
+                        request.title ?? 'Hello Stacked Dialog!!',
                         style: const TextStyle(
-                            fontSize: 16, fontWeight: FontWeight.w900),
+                          fontSize: 16,
+                          fontWeight: FontWeight.w900,
+                        ),
                       ),
-                      verticalSpaceTiny,
-                      Text(
-                        request.description!,
-                        style:
-                            const TextStyle(fontSize: 14, color: kcMediumGrey),
-                        maxLines: 3,
-                        softWrap: true,
-                      ),
+                      if (request.description != null) ...[
+                        verticalSpaceTiny,
+                        Text(
+                          request.description!,
+                          style: const TextStyle(
+                            fontSize: 14,
+                            color: kcMediumGrey,
+                          ),
+                          maxLines: 3,
+                          softWrap: true,
+                        ),
+                      ],
                     ],
                   ),
                 ),
@@ -60,24 +66,19 @@ class InfoAlertDialog extends StackedView<InfoAlertDialogModel> {
                   width: _graphicSize,
                   height: _graphicSize,
                   decoration: const BoxDecoration(
-                    color: Color(0xffF6E7B0),
+                    color: Color(0xFFF6E7B0),
                     borderRadius: BorderRadius.all(
                       Radius.circular(_graphicSize / 2),
                     ),
                   ),
                   alignment: Alignment.center,
-                  child: const Text(
-                    '⭐️',
-                    style: TextStyle(fontSize: 30),
-                  ),
+                  child: const Text('⭐️', style: TextStyle(fontSize: 30)),
                 )
               ],
             ),
             verticalSpaceMedium,
             GestureDetector(
-              onTap: () => completer(DialogResponse(
-                confirmed: true,
-              )),
+              onTap: () => completer(DialogResponse(confirmed: true)),
               child: Container(
                 height: 50,
                 width: double.infinity,
@@ -95,7 +96,7 @@ class InfoAlertDialog extends StackedView<InfoAlertDialogModel> {
                   ),
                 ),
               ),
-            )
+            ),
           ],
         ),
       ),
