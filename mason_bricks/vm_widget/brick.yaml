@@ -1,0 +1,26 @@
+name: vm_widget
+description: Mason script to generate view template
+version: 0.1.0+1
+environment:
+  mason: ">=0.1.0-dev.41 <0.1.0"
+vars:
+  modulename:
+    type: string
+    description: Module name
+    default: YourModule
+    prompt: "Module name?"
+  viewname:
+    type: string
+    description: View name
+    default: YourViewName
+    prompt: "View name?"
+  isreactive:
+    type: string
+    description: reactive value for the ViewModelWidget
+    default: false
+    prompt: "is widget reactive?"
+  filename:
+    type: string
+    description: widget filename
+    default: widget
+    prompt: "filename?"

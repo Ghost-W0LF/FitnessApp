@@ -1,0 +1,16 @@
+name: view
+description: Mason script to generate view template
+version: 0.1.0+1
+environment:
+  mason: ">=0.1.0-dev.41 <0.1.0"
+vars:
+  modulename:
+    type: string
+    description: Module name
+    default: true
+    prompt: "Module name?"
+  filename:
+    type: string
+    description: widget filename
+    default: widget
+    prompt: "filename?"

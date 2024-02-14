@@ -1,0 +1,22 @@
+name: repo
+description: Create a new repository for a view
+
+
+version: 0.1.0+1
+
+
+environment:
+  mason: ">=0.1.0-dev.41 <0.1.0"
+
+vars:
+  modulename:
+    type: string
+    description: Module name
+    default: true
+    prompt: Module name?
+
+  featurename:
+    type: string
+    description: feature name
+    default: feature
+    prompt: feature name?
