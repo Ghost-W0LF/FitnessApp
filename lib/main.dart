@@ -8,6 +8,7 @@ import 'package:stacked_services/stacked_services.dart';
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await setupLocator();
+  await injectSingletons();
   setupBottomSheetUi();
   setupDialogUi();
   runApp(const MainApp());
