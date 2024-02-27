@@ -36,7 +36,6 @@ import 'package:baseapp/ui/dialogs/info_alert/info_alert_dialog.dart';
     StackedDialog(classType: ConfirmationDialog),
     StackedDialog(classType: SuccessDialog),
     StackedDialog(classType: InfoAlertDialog),
-    StackedDialog(classType: InfoAlertDialog),
 // @stacked-dialog
   ],
 )
