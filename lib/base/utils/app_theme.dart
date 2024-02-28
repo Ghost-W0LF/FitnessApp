@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:google_fonts/google_fonts.dart';
 
 class AppTheme {
   AppTheme._();
@@ -14,7 +15,8 @@ class AppTheme {
       iconButtonTheme: _iconButtonThemeDataLight,
       colorScheme: _lightColorScheme,
       outlinedButtonTheme: _outlineButtonThemeDataLight,
-      // textTheme: _textThemeLight,
+      textTheme: _textThemeLight,
+      cardTheme: CardTheme(color: _primarySwatch.shade50),
       toggleButtonsTheme: const ToggleButtonsThemeData(
         selectedColor: _primary,
       ),
@@ -25,43 +27,43 @@ class AppTheme {
 
   // Define the default `TextTheme`. Use this to specify the default
   // text styling for headlines, titles, bodies of text, and more.
-  // static final TextTheme _textThemeLight = TextTheme(
-  //   displayLarge: _getHeadlineFontTextStyle().copyWith(
-  //       fontSize: 30.sp,
-  //       fontWeight: FontWeight.w700,
-  //       decorationThickness: 1.8,
-  //       color: _foregroundLight),
-  //   titleLarge: _getHeadlineFontTextStyle().copyWith(
-  //       fontSize: 20.0.sp,
-  //       fontWeight: FontWeight.w700,
-  //       decorationThickness: 1.8,
-  //       color: _foregroundLight),
-  //   titleMedium: _getHeadlineFontTextStyle().copyWith(
-  //       fontSize: 16.0.sp,
-  //       fontWeight: FontWeight.w700,
-  //       decorationThickness: 1.8,
-  //       color: _foregroundLight),
-  //   titleSmall: _getHeadlineFontTextStyle().copyWith(
-  //       fontSize: 12.0.sp,
-  //       decorationThickness: 1.8,
-  //       fontWeight: FontWeight.w700,
-  //       color: _foregroundLight),
-  //   bodyLarge: _getBodyFontTextStyle().copyWith(
-  //       fontSize: 20.0.sp,
-  //       decorationThickness: 1.8,
-  //       fontWeight: FontWeight.w500,
-  //       color: _foregroundLight),
-  //   bodyMedium: _getBodyFontTextStyle().copyWith(
-  //       fontSize: 16.0.sp,
-  //       decorationThickness: 1.8,
-  //       fontWeight: FontWeight.w500,
-  //       color: _foregroundLight),
-  //   bodySmall: _getBodyFontTextStyle().copyWith(
-  //     fontSize: 12.0.sp,
-  //     color: _foregroundLight,
-  //     decorationThickness: 1.8,
-  //   ),
-  // );
+  static final TextTheme _textThemeLight = TextTheme(
+    displayLarge: _getHeadlineFontTextStyle().copyWith(
+        fontSize: 30.sp,
+        fontWeight: FontWeight.w700,
+        decorationThickness: 1.8,
+        color: _foregroundLight),
+    titleLarge: _getHeadlineFontTextStyle().copyWith(
+        fontSize: 20.0.sp,
+        fontWeight: FontWeight.w700,
+        decorationThickness: 1.8,
+        color: _foregroundLight),
+    titleMedium: _getHeadlineFontTextStyle().copyWith(
+        fontSize: 16.0.sp,
+        fontWeight: FontWeight.w700,
+        decorationThickness: 1.8,
+        color: _foregroundLight),
+    titleSmall: _getHeadlineFontTextStyle().copyWith(
+        fontSize: 12.0.sp,
+        decorationThickness: 1.8,
+        fontWeight: FontWeight.w700,
+        color: _foregroundLight),
+    bodyLarge: _getBodyFontTextStyle().copyWith(
+        fontSize: 20.0.sp,
+        decorationThickness: 1.8,
+        fontWeight: FontWeight.w500,
+        color: _foregroundLight),
+    bodyMedium: _getBodyFontTextStyle().copyWith(
+        fontSize: 16.0.sp,
+        decorationThickness: 1.8,
+        fontWeight: FontWeight.w500,
+        color: _foregroundLight),
+    bodySmall: _getBodyFontTextStyle().copyWith(
+      fontSize: 12.0.sp,
+      color: _foregroundLight,
+      decorationThickness: 1.8,
+    ),
+  );
 
   /// Outlined Button theme for light theme.
   static final OutlinedButtonThemeData _outlineButtonThemeDataLight =
@@ -106,12 +108,11 @@ class AppTheme {
     // primaryColor: Colors.grey.shade800,
     // brightness: Brightness.dark,
     primarySwatch: _greySwatch,
-
-    scaffoldBackgroundColor: Colors.grey.shade800,
+        scaffoldBackgroundColor: Colors.grey.shade800,
     appBarTheme: _appBarThemeDark,
     iconButtonTheme: _iconButtonThemeDataDark,
     colorScheme: _darkColorScheme,
-    // textTheme: _textThemeDark,
+    textTheme: _textThemeDark,
     textButtonTheme: _textButtonThemeData,
     bottomNavigationBarTheme: _bottomNavigationBarThemeDark,
     buttonTheme: _buttonThemeDark,
@@ -149,49 +150,49 @@ class AppTheme {
   );
 
   /// Text theme for dark theme.
-  // static final TextTheme _textThemeDark = TextTheme(
-  //   displayLarge: _getHeadlineFontTextStyle().copyWith(
-  //     fontSize: 30.sp,
-  //     fontWeight: FontWeight.w700,
-  //     decorationThickness: 1.8,
-  //     color: Colors.white,
-  //   ),
-  //   titleLarge: _getHeadlineFontTextStyle().copyWith(
-  //     fontSize: 20.0.sp,
-  //     fontWeight: FontWeight.w700,
-  //     decorationThickness: 1.8,
-  //     color: Colors.white,
-  //   ),
-  //   titleMedium: _getHeadlineFontTextStyle().copyWith(
-  //     fontSize: 16.0.sp,
-  //     fontWeight: FontWeight.w700,
-  //     decorationThickness: 1.8,
-  //     color: Colors.white,
-  //   ),
-  //   titleSmall: _getHeadlineFontTextStyle().copyWith(
-  //     fontSize: 12.0.sp,
-  //     decorationThickness: 1.8,
-  //     fontWeight: FontWeight.w700,
-  //     color: Colors.white,
-  //   ),
-  //   bodyLarge: _getBodyFontTextStyle().copyWith(
-  //     fontSize: 20.0.sp,
-  //     decorationThickness: 1.8,
-  //     fontWeight: FontWeight.w500,
-  //     color: Colors.white,
-  //   ),
-  //   bodyMedium: _getBodyFontTextStyle().copyWith(
-  //     fontSize: 16.0.sp,
-  //     decorationThickness: 1.8,
-  //     fontWeight: FontWeight.w500,
-  //     color: Colors.white,
-  //   ),
-  //   bodySmall: _getBodyFontTextStyle().copyWith(
-  //     fontSize: 12.0.sp,
-  //     color: Colors.black,
-  //     decorationThickness: 1.8,
-  //   ),
-  // );
+  static final TextTheme _textThemeDark = TextTheme(
+    displayLarge: _getHeadlineFontTextStyle().copyWith(
+      fontSize: 30.sp,
+      fontWeight: FontWeight.w700,
+      decorationThickness: 1.8,
+      color: Colors.white,
+    ),
+    titleLarge: _getHeadlineFontTextStyle().copyWith(
+      fontSize: 20.0.sp,
+      fontWeight: FontWeight.w700,
+      decorationThickness: 1.8,
+      color: Colors.white,
+    ),
+    titleMedium: _getHeadlineFontTextStyle().copyWith(
+      fontSize: 16.0.sp,
+      fontWeight: FontWeight.w700,
+      decorationThickness: 1.8,
+      color: Colors.white,
+    ),
+    titleSmall: _getHeadlineFontTextStyle().copyWith(
+      fontSize: 12.0.sp,
+      decorationThickness: 1.8,
+      fontWeight: FontWeight.w700,
+      color: Colors.white,
+    ),
+    bodyLarge: _getBodyFontTextStyle().copyWith(
+      fontSize: 20.0.sp,
+      decorationThickness: 1.8,
+      fontWeight: FontWeight.w500,
+      color: Colors.white,
+    ),
+    bodyMedium: _getBodyFontTextStyle().copyWith(
+      fontSize: 16.0.sp,
+      decorationThickness: 1.8,
+      fontWeight: FontWeight.w500,
+      color: Colors.white,
+    ),
+    bodySmall: _getBodyFontTextStyle().copyWith(
+      fontSize: 12.0.sp,
+      color: Colors.black,
+      decorationThickness: 1.8,
+    ),
+  );
 
   /// Text button theme for dark theme.
   static final TextButtonThemeData _textButtonThemeData = TextButtonThemeData(
@@ -229,39 +230,38 @@ class AppTheme {
       ),
     ),
   );
-
-  /// App bar theme for dark theme.
+    /// App bar theme for dark theme.
   static final AppBarTheme _appBarThemeDark = AppBarTheme(
     color: Colors.grey.shade800,
     elevation: 0,
     systemOverlayStyle: SystemUiOverlayStyle.light.copyWith(
-      systemNavigationBarColor: Colors.black,
-      // statusBarColor: Colors.grey.shade800,
-      statusBarBrightness: Brightness.dark,
-    ),
+        systemNavigationBarColor: Colors.white,
+        statusBarColor: Colors.black,
+        statusBarIconBrightness: Brightness.light,
+        statusBarBrightness: Brightness.dark),
     iconTheme: const IconThemeData(color: Colors.white),
     centerTitle: true,
-    // titleTextStyle: _getBodyFontTextStyle().copyWith(
-    //   color: Colors.white,
-    //   fontSize: 16.sp,
-    //   fontWeight: FontWeight.bold,
-    // ),
+    titleTextStyle: _getBodyFontTextStyle().copyWith(
+      color: Colors.white,
+      fontSize: 16.sp,
+      fontWeight: FontWeight.bold,
+    ),
   );
 
   /// Appbar theme for light theme.
   static final AppBarTheme _appBarThemeLight = AppBarTheme(
-    actionsIconTheme: const IconThemeData(color: Colors.grey),
-    backgroundColor: Colors.white,
-    elevation: 0,
-    iconTheme: const IconThemeData(color: _primary),
-    systemOverlayStyle: SystemUiOverlayStyle.light.copyWith(
-        systemNavigationBarColor: Colors.white,
-        statusBarColor: _primary,
-        statusBarBrightness: Brightness.dark),
-    centerTitle: true,
-    // titleTextStyle: _getBodyFontTextStyle().copyWith(
-    //     color: _primary, fontSize: 16.sp, fontWeight: FontWeight.bold)
-  );
+      actionsIconTheme: const IconThemeData(color: Colors.grey),
+      backgroundColor: Colors.white,
+      elevation: 0,
+      iconTheme: const IconThemeData(color: _primary),
+      systemOverlayStyle: SystemUiOverlayStyle.light.copyWith(
+          systemNavigationBarColor: Colors.white,
+          statusBarColor: Colors.white,
+          statusBarIconBrightness: Brightness.dark,
+          statusBarBrightness: Brightness.dark),
+      centerTitle: true,
+      titleTextStyle: _getBodyFontTextStyle().copyWith(
+          color: _primary, fontSize: 16.sp, fontWeight: FontWeight.bold));
 
   ///#########################START COLORS############################################
 
@@ -347,14 +347,13 @@ class AppTheme {
   static TextStyle? bodySmallTextStyle(BuildContext context) {
     return Theme.of(context).textTheme.bodySmall;
   }
+    static TextStyle _getHeadlineFontTextStyle() {
+    return GoogleFonts.laila();
+  }
 
-  // static TextStyle _getHeadlineFontTextStyle() {
-  //   return GoogleFonts.laila();
-  // }
-
-  // static TextStyle _getBodyFontTextStyle() {
-  //   return GoogleFonts.imprima();
-  // }
+  static TextStyle _getBodyFontTextStyle() {
+    return GoogleFonts.imprima();
+  }
 
   static Color secondaryColor(BuildContext context) {
     return Theme.of(context).colorScheme.secondary;
@@ -410,5 +409,9 @@ class AppTheme {
 
   static TextTheme textTheme(BuildContext context) {
     return Theme.of(context).textTheme;
+  }
+
+  static SystemUiOverlayStyle systemUiOverlayStyle(BuildContext context) {
+    return Theme.of(context).appBarTheme.systemOverlayStyle!;
   }
 }
