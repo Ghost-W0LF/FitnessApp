@@ -1,8 +1,10 @@
 import 'package:baseapp/app/app.dialogs.dart';
+import 'package:baseapp/base/utils/injector.dart';
 import 'package:flutter/material.dart';
 import 'package:baseapp/app/app.bottomsheets.dart';
 import 'package:baseapp/app/app.locator.dart';
 import 'package:baseapp/app/app.router.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:stacked_services/stacked_services.dart';
 
 Future<void> main() async {
