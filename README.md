@@ -1,5 +1,11 @@
 # baseapp
 
+- Flutter: 3.27.1
+- Dart: 3.6.0
+- Kotlin : 1.8.22
+- AGP: 8.1.0
+- Gradle: 8.5
+
 ### Flutter base project that has most basic features handled.
 
 <br>
