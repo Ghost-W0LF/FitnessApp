@@ -13,6 +13,16 @@ class HomeViewModel extends BaseViewModel {
 
   int _counter = 0;
 
+  String _selectedCountry = "Nepal";
+
+  String get selectedCountry => _selectedCountry;
+  void setSelectedCountry(String value) {
+    _selectedCountry = value;
+    rebuildUi();
+  }
+
+  List<String> countryList = ["Nepal", "India", "America", "Russia", "China"];
+
   void incrementCounter() {
     _counter++;
     rebuildUi();

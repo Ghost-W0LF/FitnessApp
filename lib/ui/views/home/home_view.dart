@@ -1,3 +1,4 @@
+import 'package:baseapp/base/widgets/drop_down/base_drop_down_field.dart';
 import 'package:flutter/material.dart';
 import 'package:stacked/stacked.dart';
 import 'package:baseapp/ui/common/app_colors.dart';
@@ -18,59 +19,65 @@ class HomeView extends StackedView<HomeViewModel> {
       body: SafeArea(
         child: Padding(
           padding: const EdgeInsets.symmetric(horizontal: 25.0),
-          child: Center(
-            child: Column(
-              mainAxisSize: MainAxisSize.max,
-              mainAxisAlignment: MainAxisAlignment.spaceBetween,
-              children: [
-                verticalSpaceLarge,
-                Column(
-                  children: [
-                    const Text(
-                      'Hello, STACKED!',
+          child: Column(
+            mainAxisSize: MainAxisSize.max,
+            mainAxisAlignment: MainAxisAlignment.spaceBetween,
+            children: [
+              verticalSpaceLarge,
+              BaseDropdownField(
+                  titleText: "Select Country",
+                  selectedItem: viewModel.selectedCountry,
+                  isListAsString: true,
+                  onChanged: (item) {
+                    viewModel.setSelectedCountry(item);
+                  },
+                  itemList: viewModel.countryList),
+              Column(
+                children: [
+                  const Text(
+                    'Hello, STACKED!',
+                    style: TextStyle(
+                      fontSize: 35,
+                      fontWeight: FontWeight.w900,
+                    ),
+                  ),
+                  verticalSpaceMedium,
+                  MaterialButton(
+                    color: Colors.black,
+                    onPressed: viewModel.incrementCounter,
+                    child: Text(
+                      viewModel.counterLabel,
+                      style: const TextStyle(color: Colors.white),
+                    ),
+                  ),
+                ],
+              ),
+              Row(
+                mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                children: [
+                  MaterialButton(
+                    color: kcDarkGreyColor,
+                    onPressed: viewModel.showDialog,
+                    child: const Text(
+                      'Show Dialog',
                       style: TextStyle(
-                        fontSize: 35,
-                        fontWeight: FontWeight.w900,
+                        color: Colors.white,
                       ),
                     ),
-                    verticalSpaceMedium,
-                    MaterialButton(
-                      color: Colors.black,
-                      onPressed: viewModel.incrementCounter,
-                      child: Text(
-                        viewModel.counterLabel,
-                        style: const TextStyle(color: Colors.white),
+                  ),
+                  MaterialButton(
+                    color: kcDarkGreyColor,
+                    onPressed: viewModel.showBottomSheet,
+                    child: const Text(
+                      'Show Bottom Sheet',
+                      style: TextStyle(
+                        color: Colors.white,
                       ),
                     ),
-                  ],
-                ),
-                Row(
-                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                  children: [
-                    MaterialButton(
-                      color: kcDarkGreyColor,
-                      onPressed: viewModel.showDialog,
-                      child: const Text(
-                        'Show Dialog',
-                        style: TextStyle(
-                          color: Colors.white,
-                        ),
-                      ),
-                    ),
-                    MaterialButton(
-                      color: kcDarkGreyColor,
-                      onPressed: viewModel.showBottomSheet,
-                      child: const Text(
-                        'Show Bottom Sheet',
-                        style: TextStyle(
-                          color: Colors.white,
-                        ),
-                      ),
-                    ),
-                  ],
-                )
-              ],
-            ),
+                  ),
+                ],
+              )
+            ],
           ),
         ),
       ),
