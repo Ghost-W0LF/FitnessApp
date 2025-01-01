@@ -7,6 +7,7 @@ import 'package:baseapp/ui/user/views/signup/model/signup_response.dart';
 import 'package:dio/dio.dart';
 import 'package:injectable/injectable.dart';
 import 'package:retrofit/dio.dart';
+import 'package:retrofit/error_logger.dart';
 import 'package:retrofit/http.dart';
 
 part 'user_service.g.dart';

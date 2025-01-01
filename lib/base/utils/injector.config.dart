@@ -9,55 +9,56 @@
 
 // ignore_for_file: no_leading_underscores_for_library_prefixes
 import 'package:baseapp/base/cache_storage_service/cache_storage_service.dart'
-    as _i3;
-import 'package:baseapp/network/dio_service_module.dart' as _i11;
-import 'package:baseapp/network/network.dart' as _i5;
-import 'package:baseapp/ui/user/services/user_service.dart' as _i9;
+    as _i969;
+import 'package:baseapp/network/dio_service_module.dart' as _i98;
+import 'package:baseapp/network/network.dart' as _i219;
+import 'package:baseapp/ui/user/services/user_service.dart' as _i17;
 import 'package:baseapp/ui/user/views/change_password/repository/change_password_repository_impl.dart'
-    as _i4;
+    as _i379;
 import 'package:baseapp/ui/user/views/forgot_password/repository/forgot_password_repository_impl.dart'
-    as _i6;
+    as _i959;
 import 'package:baseapp/ui/user/views/login/repository/login_repository_impl.dart'
-    as _i7;
+    as _i764;
 import 'package:baseapp/ui/user/views/signup/repository/signup_repository_impl.dart'
-    as _i8;
-import 'package:dio/dio.dart' as _i10;
-import 'package:get_it/get_it.dart' as _i1;
-import 'package:injectable/injectable.dart' as _i2;
+    as _i541;
+import 'package:dio/dio.dart' as _i361;
+import 'package:get_it/get_it.dart' as _i174;
+import 'package:injectable/injectable.dart' as _i526;
 
-extension GetItInjectableX on _i1.GetIt {
+extension GetItInjectableX on _i174.GetIt {
 // initializes the registration of main-scope dependencies inside of GetIt
-  _i1.GetIt init({
+  _i174.GetIt init({
     String? environment,
-    _i2.EnvironmentFilter? environmentFilter,
+    _i526.EnvironmentFilter? environmentFilter,
   }) {
-    final gh = _i2.GetItHelper(
+    final gh = _i526.GetItHelper(
       this,
       environment,
       environmentFilter,
     );
     final dioServiceModule = _$DioServiceModule();
-    gh.lazySingleton<_i3.CacheStorageService>(() => _i3.CacheStorageService());
-    gh.lazySingleton<_i4.ChangePasswordRepositoryImpl>(
-      () => _i4.ChangePasswordRepositoryImpl(),
+    gh.lazySingleton<_i959.ForgotPasswordRepositoryImpl>(
+      () => _i959.ForgotPasswordRepositoryImpl(),
       dispose: (i) => i.dispose(),
     );
-    gh.lazySingleton<_i5.Dio>(() => dioServiceModule.dio());
-    gh.lazySingleton<_i6.ForgotPasswordRepositoryImpl>(
-      () => _i6.ForgotPasswordRepositoryImpl(),
+    gh.lazySingleton<_i541.SignupRepositoryImpl>(
+      () => _i541.SignupRepositoryImpl(),
       dispose: (i) => i.dispose(),
     );
-    gh.lazySingleton<_i7.LoginRepositoryImpl>(
-      () => _i7.LoginRepositoryImpl(),
+    gh.lazySingleton<_i379.ChangePasswordRepositoryImpl>(
+      () => _i379.ChangePasswordRepositoryImpl(),
       dispose: (i) => i.dispose(),
     );
-    gh.lazySingleton<_i8.SignupRepositoryImpl>(
-      () => _i8.SignupRepositoryImpl(),
+    gh.lazySingleton<_i764.LoginRepositoryImpl>(
+      () => _i764.LoginRepositoryImpl(),
       dispose: (i) => i.dispose(),
     );
-    gh.lazySingleton<_i9.UserService>(() => _i9.UserService(gh<_i10.Dio>()));
+    gh.lazySingleton<_i219.Dio>(() => dioServiceModule.dio());
+    gh.lazySingleton<_i969.CacheStorageService>(
+        () => _i969.CacheStorageService());
+    gh.lazySingleton<_i17.UserService>(() => _i17.UserService(gh<_i361.Dio>()));
     return this;
   }
 }
 
-class _$DioServiceModule extends _i11.DioServiceModule {}
+class _$DioServiceModule extends _i98.DioServiceModule {}
