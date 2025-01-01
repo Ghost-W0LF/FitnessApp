@@ -63,9 +63,7 @@ class BaseDropdownField extends StatefulWidget {
   final Widget Function(BuildContext context, dynamic item)? dropdownBuilder;
 
   /// Add custom widget to dropdown list item
-  final Widget Function(
-          BuildContext context, dynamic object, bool disabledItemFn)?
-      popupItemBuilder;
+  final Widget Function(BuildContext, dynamic, bool, bool)? popupItemBuilder;
 
   /// Flag to determine if list item is string or an object
   final bool? isListAsString;
@@ -159,21 +157,24 @@ class _BaseDropdownFieldState extends State<BaseDropdownField> {
         children: [
           _buildTitleWidget(),
           DropdownSearch(
+            compareFn: (item1, item2) {
+              return item1 == item2;
+            },
             key: widget.dropdownKey,
             enabled: widget.enabled ?? true,
             filterFn: widget.filterFn ??
                 (dynamic item, searchText) => _filterByName(item, searchText),
             popupProps: _buildPopupProps(context),
-            items: widget.itemList,
+            items: (f, cs) => widget.itemList,
             selectedItem: widget.selectedItem,
             onChanged: (dynamic value) => _handleOnChange(value),
             dropdownBuilder: (itemIsSelected)
                 ? (context, dynamic selectedItem) =>
                     _buildDropdownBuilder(context, selectedItem)
                 : null,
-            dropdownButtonProps: _buildDopdownButtonProps(context),
+            decoratorProps: _buildDropdownButtonProps(context),
             validator: widget.validator,
-            dropdownDecoratorProps: _buildDropDownDecoratorProps(context),
+            // decoratorProps: _buildDropDownDecoratorProps(context),
           ),
         ],
       ),
@@ -201,12 +202,9 @@ class _BaseDropdownFieldState extends State<BaseDropdownField> {
     }
   }
 
-  DropdownButtonProps _buildDopdownButtonProps(BuildContext context) {
-    return DropdownButtonProps(
-      icon: Icon(
-        Icons.expand_more,
-        color: AppTheme.secondaryColor(context),
-      ),
+  DropDownDecoratorProps _buildDropdownButtonProps(BuildContext context) {
+    return DropDownDecoratorProps(
+      decoration: InputDecoration(),
     );
   }
 
@@ -230,7 +228,7 @@ class _BaseDropdownFieldState extends State<BaseDropdownField> {
             : selectedItem.name.toString(),
         maxLines: 1,
         style: AppTheme.bodySmallTextStyle(context)?.copyWith(
-          color: AppColor.whiteColor,
+          color: Colors.black,
           overflow: TextOverflow.ellipsis,
         ),
       );
@@ -247,7 +245,7 @@ class _BaseDropdownFieldState extends State<BaseDropdownField> {
       searchFieldProps: _buildSearchFieldProps(context),
       showSearchBox: widget.showSearchBox,
       itemBuilder: widget.popupItemBuilder ??
-          (context, dynamic item, _) {
+          (context, dynamic item, _, bool isSelected) {
             return Container(
               color: AppColor.whiteColor,
               child: Padding(
@@ -258,8 +256,7 @@ class _BaseDropdownFieldState extends State<BaseDropdownField> {
                       : item.name.toString(),
                   maxLines: 1,
                   style: AppTheme.bodySmallTextStyle(context)?.copyWith(
-                      overflow: TextOverflow.ellipsis,
-                      color: AppColor.whiteColor),
+                      overflow: TextOverflow.ellipsis, color: Colors.black),
                 ),
               ),
             );
@@ -290,7 +287,7 @@ class _BaseDropdownFieldState extends State<BaseDropdownField> {
     return DropDownDecoratorProps(
       baseStyle: AppTheme.bodySmallTextStyle(context)
           ?.copyWith(overflow: TextOverflow.ellipsis),
-      dropdownSearchDecoration: InputDecoration(
+      decoration: InputDecoration(
         fillColor: AppColor.whiteColor,
         filled: widget.isFilled,
         contentPadding: (widget.contentPadding) ??
