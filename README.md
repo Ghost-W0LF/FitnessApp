@@ -94,9 +94,9 @@
     mason make vm_widget
     ```
 
-After creating a view from mason, it needs to be manually registered in Stacked Routes.
-For that, open file lib/app/app.dart and in routes list, add:
-MaterialRoute(page: {YourViewClass})
+After creating a view from mason, it needs to be manually registered in Stacked Routes. <br>
+For that, open file lib/app/app.dart and in routes list, add: <br>
+MaterialRoute(page: {YourViewClass}) <br>
 Then, run
 ```
 flutter pub get && flutter pub run build_runner build --delete-conflicting-outputs
