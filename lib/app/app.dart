@@ -10,7 +10,6 @@ import 'package:baseapp/ui/dialogs/progress/progress_dialog.dart';
 import 'package:baseapp/ui/dialogs/confirmation/confirmation_dialog.dart';
 import 'package:baseapp/ui/dialogs/success/success_dialog.dart';
 import 'package:baseapp/ui/dialogs/info_alert/info_alert_dialog.dart';
-import 'package:baseapp/ui/dialogs/info_alert/info_alert_dialog.dart';
 // @stacked-import
 
 @StackedApp(
