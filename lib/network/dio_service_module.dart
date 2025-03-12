@@ -1,4 +1,5 @@
 import 'package:baseapp/base/base.dart';
+import 'package:baseapp/base/utils/alice/alice_config.dart';
 import 'package:baseapp/network/network.dart';
 import 'package:baseapp/network/network_interceptor.dart';
 import 'package:injectable/injectable.dart';
@@ -20,6 +21,9 @@ abstract class DioServiceModule {
     _dio = Dio(options);
     _dio?.interceptors.addAll(
         [AuthInterceptor(), AwesomeDioInterceptor(), NetworkInterceptor()]);
+    if (kDebugMode) {
+      _dio?.interceptors.addAll([AliceConfig().alice.getDioInterceptor()]);
+    }
     return _dio!;
   }
 }

@@ -1,10 +1,12 @@
 import 'package:baseapp/app/app.dialogs.dart';
 import 'package:baseapp/base/utils/injector.dart';
+import 'package:baseapp/network/network.dart';
 import 'package:flutter/material.dart';
 import 'package:baseapp/app/app.bottomsheets.dart';
 import 'package:baseapp/app/app.locator.dart';
 import 'package:baseapp/app/app.router.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:overlay_support/overlay_support.dart';
 import 'package:stacked_services/stacked_services.dart';
 
 Future<void> main() async {
@@ -26,15 +28,23 @@ class MainApp extends StatelessWidget {
         minTextAdapt: true,
         splitScreenMode: true,
         builder: (context, _) {
-          return MaterialApp(
-            debugShowCheckedModeBanner: false,
-            initialRoute: Routes.startupView,
-            onGenerateRoute: StackedRouter().onGenerateRoute,
-            navigatorKey: StackedService.navigatorKey,
-            navigatorObservers: [
-              StackedService.routeObserver,
-            ],
-          );
+          return kDebugMode
+              ? OverlaySupport.global(
+                  child: _buildMaterialApp(context),
+                )
+              : _buildMaterialApp(context);
         });
+  }
+
+  Widget _buildMaterialApp(BuildContext context) {
+    return MaterialApp(
+      debugShowCheckedModeBanner: false,
+      initialRoute: Routes.startupView,
+      onGenerateRoute: StackedRouter().onGenerateRoute,
+      navigatorKey: StackedService.navigatorKey,
+      navigatorObservers: [
+        StackedService.routeObserver,
+      ],
+    );
   }
 }

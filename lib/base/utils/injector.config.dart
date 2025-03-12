@@ -10,6 +10,7 @@
 // ignore_for_file: no_leading_underscores_for_library_prefixes
 import 'package:baseapp/base/cache_storage_service/cache_storage_service.dart'
     as _i969;
+import 'package:baseapp/base/utils/alice/alice_config.dart' as _i407;
 import 'package:baseapp/network/dio_service_module.dart' as _i98;
 import 'package:baseapp/network/network.dart' as _i219;
 import 'package:baseapp/ui/user/services/user_service.dart' as _i17;
@@ -56,6 +57,7 @@ extension GetItInjectableX on _i174.GetIt {
     gh.lazySingleton<_i219.Dio>(() => dioServiceModule.dio());
     gh.lazySingleton<_i969.CacheStorageService>(
         () => _i969.CacheStorageService());
+    gh.lazySingleton<_i407.AliceConfig>(() => _i407.AliceConfig());
     gh.lazySingleton<_i17.UserService>(() => _i17.UserService(gh<_i361.Dio>()));
     return this;
   }
