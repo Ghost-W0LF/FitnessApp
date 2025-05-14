@@ -1,8 +1,8 @@
+import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:srhct_demo/base/base.dart';
 import 'package:srhct_demo/base/widgets/loading_indicator/loading_indicator.dart';
 import 'package:srhct_demo/base/widgets/text/body_text.dart';
-import 'package:flutter/material.dart';
-import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 class PrimaryButton extends StatelessWidget {
   const PrimaryButton(
@@ -11,7 +11,7 @@ class PrimaryButton extends StatelessWidget {
       required this.onTap,
       this.height,
       this.width,
-      required this.buttonColor,
+      this.buttonColor,
       this.isDisabled = false,
       this.isLoading = false});
 
@@ -21,7 +21,7 @@ class PrimaryButton extends StatelessWidget {
   final bool isDisabled;
   final double? height;
   final double? width;
-  final Color buttonColor;
+  final Color? buttonColor;
   @override
   Widget build(BuildContext context) {
     return IgnorePointer(
@@ -33,7 +33,9 @@ class PrimaryButton extends StatelessWidget {
           width: width ?? 1.sw,
           height: height ?? 0.05.sh,
           decoration: BoxDecoration(
-            color: buttonColor,
+            color: buttonColor ??
+                AppTheme.appThemeLight.colorScheme
+                    .primary, // Default color to primary from theme
             borderRadius: BorderRadius.circular(5),
           ),
           child: Align(
