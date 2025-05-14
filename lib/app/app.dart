@@ -4,6 +4,8 @@ import 'package:srhct_demo/ui/dialogs/error/error_dialog.dart';
 import 'package:srhct_demo/ui/dialogs/info_alert/info_alert_dialog.dart';
 import 'package:srhct_demo/ui/dialogs/progress/progress_dialog.dart';
 import 'package:srhct_demo/ui/dialogs/success/success_dialog.dart';
+import 'package:srhct_demo/ui/register/views/register/register_view.dart';
+import 'package:srhct_demo/ui/verify/views/verify/verify_view.dart';
 import 'package:srhct_demo/ui/views/home/home_view.dart';
 import 'package:srhct_demo/ui/views/startup/startup_view.dart';
 import 'package:stacked/stacked_annotations.dart';
@@ -18,6 +20,8 @@ import '../ui/dashboard/views/dashboard/dashboard_view.dart';
     MaterialRoute(page: HomeView),
     MaterialRoute(page: StartupView),
     MaterialRoute(page: DashboardView),
+    MaterialRoute(page: RegisterView),
+    MaterialRoute(page: VerifyView),
     // @stacked-route
   ],
   dependencies: [

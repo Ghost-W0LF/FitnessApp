@@ -29,9 +29,17 @@ class DashboardView extends BaseStackedView<DashboardViewModel> {
       body: Column(
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
-          PrimaryButton(buttonText: 'Register', onTap: () {}),
+          PrimaryButton(
+              buttonText: 'Register',
+              onTap: () {
+                viewModel.navigateToRegister();
+              }),
           verticalSpaceMedium,
-          PrimaryButton(buttonText: 'Verify', onTap: () {}),
+          PrimaryButton(
+              buttonText: 'Verify',
+              onTap: () {
+                viewModel.navigateToVerify();
+              }),
         ],
       ),
     );
