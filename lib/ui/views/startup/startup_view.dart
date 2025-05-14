@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/scheduler.dart';
+import 'package:srhct_demo/ui/common/ui_helpers.dart';
 import 'package:stacked/stacked.dart';
-import 'package:baseapp/ui/common/ui_helpers.dart';
 
 import 'startup_viewmodel.dart';
 
@@ -19,10 +19,6 @@ class StartupView extends StackedView<StartupViewModel> {
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            Text(
-              'STACKED',
-              style: TextStyle(fontSize: 40, fontWeight: FontWeight.w900),
-            ),
             Row(
               mainAxisSize: MainAxisSize.min,
               children: [

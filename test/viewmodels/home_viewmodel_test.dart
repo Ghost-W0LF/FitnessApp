@@ -1,9 +1,9 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mockito/mockito.dart';
-import 'package:baseapp/app/app.bottomsheets.dart';
-import 'package:baseapp/app/app.locator.dart';
-import 'package:baseapp/ui/common/app_strings.dart';
-import 'package:baseapp/ui/views/home/home_viewmodel.dart';
+import 'package:srhct_demo/app/app.bottomsheets.dart';
+import 'package:srhct_demo/app/app.locator.dart';
+import 'package:srhct_demo/ui/common/app_strings.dart';
+import 'package:srhct_demo/ui/views/home/home_viewmodel.dart';
 
 import '../helpers/test_helpers.dart';
 

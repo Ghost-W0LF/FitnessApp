@@ -1,5 +1,6 @@
-import 'package:baseapp/base/base.dart';
 import 'package:flutter/material.dart';
+import 'package:srhct_demo/base/base.dart';
+import 'package:srhct_demo/base/widgets/appbar/base_appbar.dart';
 
 import 'view_model/dashboard_viewmodel.dart';
 
@@ -17,7 +18,16 @@ class DashboardView extends BaseStackedView<DashboardViewModel> {
     DashboardViewModel viewModel,
     Widget? child,
   ) {
-    return Scaffold();
+    return Scaffold(
+      appBar: BaseAppBar(
+        title: "Home",
+      ),
+      body: Column(
+        children: [
+          Text("Home"),
+        ],
+      ),
+    );
   }
 
   @override

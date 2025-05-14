@@ -1,7 +1,7 @@
-import 'package:baseapp/app/app.bottomsheets.dart';
-import 'package:baseapp/app/app.dialogs.dart';
-import 'package:baseapp/app/app.locator.dart';
-import 'package:baseapp/ui/common/app_strings.dart';
+import 'package:srhct_demo/app/app.bottomsheets.dart';
+import 'package:srhct_demo/app/app.dialogs.dart';
+import 'package:srhct_demo/app/app.locator.dart';
+import 'package:srhct_demo/ui/common/app_strings.dart';
 import 'package:stacked/stacked.dart';
 import 'package:stacked_services/stacked_services.dart';
 

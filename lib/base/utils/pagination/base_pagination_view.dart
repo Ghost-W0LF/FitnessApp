@@ -1,5 +1,5 @@
-import 'package:baseapp/base/utils/base_stacked_view.dart';
-import 'package:baseapp/base/utils/pagination/base_pagination_viewmodel.dart';
+import 'package:srhct_demo/base/utils/base_stacked_view.dart';
+import 'package:srhct_demo/base/utils/pagination/base_pagination_viewmodel.dart';
 import 'package:flutter/widgets.dart';
 
 /// A base view for paginated views.

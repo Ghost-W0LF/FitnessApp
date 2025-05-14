@@ -1,5 +1,5 @@
-import 'package:baseapp/base/base.dart';
-import 'package:baseapp/ui/dialogs/success/success_dialog_model.dart';
+import 'package:srhct_demo/base/base.dart';
+import 'package:srhct_demo/ui/dialogs/success/success_dialog_model.dart';
 import 'package:flutter/material.dart';
 import 'package:stacked/stacked.dart';
 import 'package:stacked_services/stacked_services.dart';

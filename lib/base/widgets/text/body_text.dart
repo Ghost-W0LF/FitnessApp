@@ -1,8 +1,8 @@
-import 'package:baseapp/base/models/text_type.dart';
-import 'package:baseapp/base/utils/app_color.dart';
-import 'package:baseapp/base/utils/app_theme.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:srhct_demo/base/models/text_type.dart';
+import 'package:srhct_demo/base/utils/app_color.dart';
+import 'package:srhct_demo/base/utils/app_theme.dart';
 
 /// Body text widget
 ///
@@ -50,10 +50,10 @@ class BodyTextWidget extends StatelessWidget {
   ///
   /// [text] parameter must not be null
   const BodyTextWidget({
-    Key? key,
+    super.key,
     required this.text,
     this.color = AppColor.whiteColor,
-    this.fontWeight = FontWeight.w500,
+    this.fontWeight = FontWeight.w300,
     this.textType = TextType.small,
     this.textDirection = TextDirection.ltr,
     this.textAlign,
@@ -61,7 +61,7 @@ class BodyTextWidget extends StatelessWidget {
     this.overflow,
     this.textDecoration = TextDecoration.none,
     this.decorationColor,
-  }) : super(key: key);
+  });
 
   @override
   Widget build(BuildContext context) {

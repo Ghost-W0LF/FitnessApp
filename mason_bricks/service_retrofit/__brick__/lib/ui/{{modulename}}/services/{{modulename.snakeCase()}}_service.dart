@@ -1,4 +1,4 @@
-import 'package:baseapp/network/network.dart';
+import 'package:srhct_demo/network/network.dart';
 import 'package:injectable/injectable.dart';
 
 part '{{modulename}}_service.g.dart';

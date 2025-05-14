@@ -1,5 +1,5 @@
-import 'package:baseapp/base/base.dart';
-import 'package:baseapp/ui/dialogs/progress/progress_dialog_model.dart';
+import 'package:srhct_demo/base/base.dart';
+import 'package:srhct_demo/ui/dialogs/progress/progress_dialog_model.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 

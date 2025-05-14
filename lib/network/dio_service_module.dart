@@ -1,7 +1,7 @@
-import 'package:baseapp/base/base.dart';
-import 'package:baseapp/base/utils/alice/alice_config.dart';
-import 'package:baseapp/network/network.dart';
-import 'package:baseapp/network/network_interceptor.dart';
+import 'package:srhct_demo/base/base.dart';
+import 'package:srhct_demo/base/utils/alice/alice_config.dart';
+import 'package:srhct_demo/network/network.dart';
+import 'package:srhct_demo/network/network_interceptor.dart';
 import 'package:injectable/injectable.dart';
 
 @module

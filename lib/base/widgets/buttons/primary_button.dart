@@ -1,6 +1,6 @@
-import 'package:baseapp/base/base.dart';
-import 'package:baseapp/base/widgets/loading_indicator/loading_indicator.dart';
-import 'package:baseapp/base/widgets/text/body_text.dart';
+import 'package:srhct_demo/base/base.dart';
+import 'package:srhct_demo/base/widgets/loading_indicator/loading_indicator.dart';
+import 'package:srhct_demo/base/widgets/text/body_text.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 

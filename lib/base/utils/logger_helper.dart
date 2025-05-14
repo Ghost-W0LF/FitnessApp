@@ -1,4 +1,4 @@
-import 'package:baseapp/app/app.logger.dart';
+import 'package:srhct_demo/app/app.logger.dart';
 import 'package:flutter/foundation.dart';
 import 'package:logger/logger.dart';
 

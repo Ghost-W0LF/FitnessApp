@@ -8,19 +8,19 @@
 // coverage:ignore-file
 
 // ignore_for_file: no_leading_underscores_for_library_prefixes
-import 'package:baseapp/base/cache_storage_service/cache_storage_service.dart'
+import 'package:srhct_demo/base/cache_storage_service/cache_storage_service.dart'
     as _i969;
-import 'package:baseapp/base/utils/alice/alice_config.dart' as _i407;
-import 'package:baseapp/network/dio_service_module.dart' as _i98;
-import 'package:baseapp/network/network.dart' as _i219;
-import 'package:baseapp/ui/user/services/user_service.dart' as _i17;
-import 'package:baseapp/ui/user/views/change_password/repository/change_password_repository_impl.dart'
+import 'package:srhct_demo/base/utils/alice/alice_config.dart' as _i407;
+import 'package:srhct_demo/network/dio_service_module.dart' as _i98;
+import 'package:srhct_demo/network/network.dart' as _i219;
+import 'package:srhct_demo/ui/user/services/user_service.dart' as _i17;
+import 'package:srhct_demo/ui/user/views/change_password/repository/change_password_repository_impl.dart'
     as _i379;
-import 'package:baseapp/ui/user/views/forgot_password/repository/forgot_password_repository_impl.dart'
+import 'package:srhct_demo/ui/user/views/forgot_password/repository/forgot_password_repository_impl.dart'
     as _i959;
-import 'package:baseapp/ui/user/views/login/repository/login_repository_impl.dart'
+import 'package:srhct_demo/ui/user/views/login/repository/login_repository_impl.dart'
     as _i764;
-import 'package:baseapp/ui/user/views/signup/repository/signup_repository_impl.dart'
+import 'package:srhct_demo/ui/user/views/signup/repository/signup_repository_impl.dart'
     as _i541;
 import 'package:dio/dio.dart' as _i361;
 import 'package:get_it/get_it.dart' as _i174;
