@@ -2,7 +2,7 @@ name: view
 description: Mason script to generate view template
 version: 0.1.0+1
 environment:
-  mason: ">=0.1.0-dev.41 <0.1.0"
+  mason: ">=0.1.0 <0.2.0"
 vars:
   modulename:
     type: string

@@ -1,4 +1,4 @@
-package com.example.baseapp
+package ai.vanillatech.srhctdemo
 
 import io.flutter.embedding.android.FlutterActivity
 
