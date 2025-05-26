@@ -1,4 +1,6 @@
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:srhct_demo/base/base.dart';
+import 'package:srhct_demo/ui/common/ui_helpers.dart';
 import 'package:srhct_demo/ui/dialogs/error/error_dialog_model.dart';
 import 'package:flutter/material.dart';
 
@@ -39,14 +41,10 @@ class ErrorDialog extends StackedView<ErrorDialogModel> {
                     mainAxisSize: MainAxisSize.min,
                     crossAxisAlignment: CrossAxisAlignment.center,
                     children: [
-                      const Icon(
-                        Icons.warning_amber_rounded,
-                        color: Colors.red,
-                        size: _graphicSize,
-                      ),
                       Text(
                         request.title ?? 'Error Occured',
                       ),
+                      verticalSpaceSmall,
                       if (request.description != null) ...[
                         Text(
                           request.description!,
@@ -68,14 +66,14 @@ class ErrorDialog extends StackedView<ErrorDialogModel> {
               onTap: () => completer(DialogResponse(confirmed: true)),
               child: Container(
                   height: 50,
-                  width: double.infinity,
+                  width: 0.25.sw,
                   alignment: Alignment.center,
                   decoration: BoxDecoration(
                     color: Colors.red,
                     borderRadius: BorderRadius.circular(25),
                   ),
                   child: const Text(
-                    "Retry",
+                    "Okay",
                   )),
             ),
           ],

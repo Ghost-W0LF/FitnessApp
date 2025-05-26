@@ -41,7 +41,7 @@ class InfoAlertDialog extends StackedView<InfoAlertDialogModel> {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(
-                        request.title ?? 'Hello Stacked Dialog!!',
+                        request.title ?? 'Warning',
                         style: const TextStyle(
                           fontSize: 16,
                           fontWeight: FontWeight.w900,
