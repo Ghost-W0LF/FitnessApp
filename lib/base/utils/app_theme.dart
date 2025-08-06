@@ -16,7 +16,7 @@ class AppTheme {
       colorScheme: _lightColorScheme,
       outlinedButtonTheme: _outlineButtonThemeDataLight,
       textTheme: _textThemeLight,
-      cardTheme: CardTheme(color: _primarySwatch.shade50),
+      // cardTheme: CardTheme(color: _primarySwatch.shade50),
       toggleButtonsTheme: const ToggleButtonsThemeData(
         selectedColor: _primary,
       ),
@@ -117,7 +117,7 @@ class AppTheme {
     bottomNavigationBarTheme: _bottomNavigationBarThemeDark,
     buttonTheme: _buttonThemeDark,
     outlinedButtonTheme: _outlineButtonThemeDataDark,
-    cardTheme: CardTheme(color: Colors.grey.shade900),
+    // cardTheme: CardTheme(color: Colors.grey.shade900),
     toggleButtonsTheme: const ToggleButtonsThemeData(
       selectedColor: Colors.white,
     ),
