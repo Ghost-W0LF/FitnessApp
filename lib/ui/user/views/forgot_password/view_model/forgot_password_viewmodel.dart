@@ -1,8 +1,8 @@
-import 'package:srhct_demo/app/app.locator.dart';
-import 'package:srhct_demo/app/app.router.dart';
-import 'package:srhct_demo/base/base.dart';
-import 'package:srhct_demo/base/utils/base_app_viewmodel.dart';
-import 'package:srhct_demo/ui/user/views/forgot_password/repository/forgot_password_repository_impl.dart';
+import 'package:baseapp/app/app.locator.dart';
+import 'package:baseapp/app/app.router.dart';
+import 'package:baseapp/base/base.dart';
+import 'package:baseapp/base/utils/base_app_viewmodel.dart';
+import 'package:baseapp/ui/user/views/forgot_password/repository/forgot_password_repository_impl.dart';
 import 'package:flutter/material.dart';
 import 'package:retrofit/dio.dart';
 

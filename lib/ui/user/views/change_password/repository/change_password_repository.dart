@@ -1,5 +1,5 @@
-import 'package:srhct_demo/base/base.dart';
-import 'package:srhct_demo/ui/user/views/change_password/model/change_password_request.dart';
+import 'package:baseapp/base/base.dart';
+import 'package:baseapp/ui/user/views/change_password/model/change_password_request.dart';
 import 'package:retrofit/dio.dart';
 
 /// Abstract class for User module api calls

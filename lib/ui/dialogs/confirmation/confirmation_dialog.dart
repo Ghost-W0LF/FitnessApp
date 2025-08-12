@@ -1,6 +1,6 @@
-import 'package:srhct_demo/base/base.dart';
-import 'package:srhct_demo/ui/common/ui_helpers.dart';
-import 'package:srhct_demo/ui/dialogs/confirmation/confirmation_dialog_model.dart';
+import 'package:baseapp/base/base.dart';
+import 'package:baseapp/ui/common/ui_helpers.dart';
+import 'package:baseapp/ui/dialogs/confirmation/confirmation_dialog_model.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 

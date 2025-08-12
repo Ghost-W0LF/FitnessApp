@@ -5,15 +5,14 @@
 // **************************************************************************
 
 // ignore_for_file: no_leading_underscores_for_library_prefixes
+import 'package:baseapp/ui/dashboard/views/dashboard/dashboard_view.dart'
+    as _i4;
+import 'package:baseapp/ui/register/views/register/register_view.dart' as _i5;
+import 'package:baseapp/ui/verify/views/verify/verify_view.dart' as _i6;
+import 'package:baseapp/ui/views/home/home_view.dart' as _i2;
+import 'package:baseapp/ui/views/startup/startup_view.dart' as _i3;
 import 'package:flutter/material.dart' as _i7;
 import 'package:flutter/material.dart';
-import 'package:srhct_demo/ui/dashboard/views/dashboard/dashboard_view.dart'
-    as _i4;
-import 'package:srhct_demo/ui/register/views/register/register_view.dart'
-    as _i5;
-import 'package:srhct_demo/ui/verify/views/verify/verify_view.dart' as _i6;
-import 'package:srhct_demo/ui/views/home/home_view.dart' as _i2;
-import 'package:srhct_demo/ui/views/startup/startup_view.dart' as _i3;
 import 'package:stacked/stacked.dart' as _i1;
 import 'package:stacked_services/stacked_services.dart' as _i8;
 

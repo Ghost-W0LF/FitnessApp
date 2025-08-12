@@ -1,4 +1,4 @@
-import 'package:srhct_demo/network/network.dart';
+import 'package:baseapp/network/network.dart';
 import 'package:flutter_alice/alice.dart';
 import 'package:injectable/injectable.dart';
 import 'package:stacked_services/stacked_services.dart';

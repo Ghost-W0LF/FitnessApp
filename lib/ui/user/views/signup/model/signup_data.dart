@@ -1,4 +1,4 @@
-import 'package:srhct_demo/ui/user/views/signup/model/signup_response.dart';
+import 'package:baseapp/ui/user/views/signup/model/signup_response.dart';
 
 class SignupData {
   String? fullName;

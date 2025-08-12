@@ -1,4 +1,4 @@
-import 'package:srhct_demo/base/base.dart';
+import 'package:baseapp/base/base.dart';
 
 class ApiErrorUtils {
   /// Parse [Exception] to [ApiError]

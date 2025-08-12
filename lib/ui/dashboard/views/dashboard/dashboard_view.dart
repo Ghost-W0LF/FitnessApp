@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
-import 'package:srhct_demo/base/base.dart';
-import 'package:srhct_demo/base/widgets/appbar/base_appbar.dart';
-import 'package:srhct_demo/base/widgets/buttons/primary_button.dart';
-import 'package:srhct_demo/base/widgets/default_scaffold.dart';
-import 'package:srhct_demo/base/widgets/drop_down/base_drop_down_button.dart';
-import 'package:srhct_demo/ui/common/ui_helpers.dart';
+import 'package:baseapp/base/base.dart';
+import 'package:baseapp/base/widgets/appbar/base_appbar.dart';
+import 'package:baseapp/base/widgets/buttons/primary_button.dart';
+import 'package:baseapp/base/widgets/default_scaffold.dart';
+import 'package:baseapp/base/widgets/drop_down/base_drop_down_button.dart';
+import 'package:baseapp/ui/common/ui_helpers.dart';
 
 import 'view_model/dashboard_viewmodel.dart';
 
