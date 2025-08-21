@@ -1,9 +1,9 @@
-import 'package:srhct_demo/app/app.locator.dart';
-import 'package:srhct_demo/base/base.dart';
-import 'package:srhct_demo/ui/user/services/user_service.dart';
-import 'package:srhct_demo/ui/user/views/login/model/login_data.dart';
-import 'package:srhct_demo/ui/user/views/login/model/login_request.dart';
-import 'package:srhct_demo/ui/user/views/login/repository/login_repository.dart';
+import 'package:baseapp/app/app.locator.dart';
+import 'package:baseapp/base/base.dart';
+import 'package:baseapp/ui/user/services/user_service.dart';
+import 'package:baseapp/ui/user/views/login/model/login_data.dart';
+import 'package:baseapp/ui/user/views/login/model/login_request.dart';
+import 'package:baseapp/ui/user/views/login/repository/login_repository.dart';
 import 'package:injectable/injectable.dart';
 
 @lazySingleton

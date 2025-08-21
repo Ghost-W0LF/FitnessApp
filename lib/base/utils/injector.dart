@@ -1,4 +1,4 @@
-import 'package:srhct_demo/base/utils/injector.config.dart';
+import 'package:baseapp/base/utils/injector.config.dart';
 import 'package:injectable/injectable.dart';
 import 'package:stacked/stacked_annotations.dart';
 

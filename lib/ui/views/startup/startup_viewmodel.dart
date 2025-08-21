@@ -1,6 +1,6 @@
-import 'package:srhct_demo/app/app.locator.dart';
-import 'package:srhct_demo/app/app.router.dart';
-import 'package:srhct_demo/base/utils/alice/alice_config.dart';
+import 'package:baseapp/app/app.locator.dart';
+import 'package:baseapp/app/app.router.dart';
+import 'package:baseapp/base/utils/alice/alice_config.dart';
 import 'package:stacked/stacked.dart';
 import 'package:stacked_services/stacked_services.dart';
 

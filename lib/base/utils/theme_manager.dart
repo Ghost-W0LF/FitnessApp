@@ -1,4 +1,4 @@
-import 'package:srhct_demo/base/base.dart';
+import 'package:baseapp/base/base.dart';
 import 'package:flutter/material.dart';
 
 class ThemeManager with ChangeNotifier {

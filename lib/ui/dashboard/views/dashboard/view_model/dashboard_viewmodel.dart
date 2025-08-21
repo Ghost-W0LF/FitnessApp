@@ -1,6 +1,6 @@
-import 'package:srhct_demo/app/app.locator.dart';
-import 'package:srhct_demo/app/app.router.dart';
-import 'package:srhct_demo/base/base.dart';
+import 'package:baseapp/app/app.locator.dart';
+import 'package:baseapp/app/app.router.dart';
+import 'package:baseapp/base/base.dart';
 import 'package:stacked_services/stacked_services.dart';
 
 /// ViewModel used in DashboardView

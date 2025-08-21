@@ -1,4 +1,4 @@
-name: srhct_demo
+name: baseapp
 description: A new Flutter project.
 publish_to: "none"
 version: 0.1.0
@@ -14,6 +14,7 @@ dependencies:
     sdk: flutter
   flutter_screenutil: ^5.9.3
   flutter_secure_storage: ^9.2.4
+  dropdown_button2: ^2.3.9
   injectable: ^2.5.0
   injectable_generator: ^2.6.2
   intl: ^0.20.2

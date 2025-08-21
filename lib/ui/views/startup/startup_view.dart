@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/scheduler.dart';
-import 'package:srhct_demo/ui/common/ui_helpers.dart';
+import 'package:baseapp/ui/common/ui_helpers.dart';
 import 'package:stacked/stacked.dart';
 
 import 'startup_viewmodel.dart';

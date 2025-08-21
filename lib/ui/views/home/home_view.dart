@@ -1,8 +1,8 @@
-import 'package:srhct_demo/base/widgets/drop_down/base_drop_down_field.dart';
+import 'package:baseapp/base/widgets/drop_down/base_drop_down_field.dart';
 import 'package:flutter/material.dart';
 import 'package:stacked/stacked.dart';
-import 'package:srhct_demo/ui/common/app_colors.dart';
-import 'package:srhct_demo/ui/common/ui_helpers.dart';
+import 'package:baseapp/ui/common/app_colors.dart';
+import 'package:baseapp/ui/common/ui_helpers.dart';
 
 import 'home_viewmodel.dart';
 

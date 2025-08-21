@@ -1,6 +1,6 @@
-import 'package:srhct_demo/base/utils/app_color.dart';
-import 'package:srhct_demo/base/utils/app_theme.dart';
-import 'package:srhct_demo/base/utils/ui_helper.dart';
+import 'package:baseapp/base/utils/app_color.dart';
+import 'package:baseapp/base/utils/app_theme.dart';
+import 'package:baseapp/base/utils/ui_helper.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
