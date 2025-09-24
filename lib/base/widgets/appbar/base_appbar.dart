@@ -1,8 +1,8 @@
 library;
 
 import 'package:flutter/material.dart';
-import 'package:baseapp/base/utils/app_theme.dart';
-import 'package:baseapp/base/widgets/text/title_text.dart';
+import 'package:community_alarm/base/utils/app_theme.dart';
+import 'package:community_alarm/base/widgets/text/title_text.dart';
 
 /// Base Appbar with default theme color in background and white color in text
 ///

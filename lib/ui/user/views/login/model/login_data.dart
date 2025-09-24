@@ -1,4 +1,4 @@
-import 'package:baseapp/ui/user/views/login/model/login_response.dart';
+import 'package:community_alarm/ui/user/views/login/model/login_response.dart';
 
 class LoginData {
   String? fullName;

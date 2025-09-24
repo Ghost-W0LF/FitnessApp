@@ -1,4 +1,4 @@
-# baseapp
+# Community Alarm App
 
 - Flutter: 3.32.5
 - Dart: 3.6.0

@@ -1,9 +1,9 @@
-import 'package:baseapp/ui/user/views/change_password/model/change_password_request.dart';
-import 'package:baseapp/ui/user/views/forgot_password/model/forgot_password_request.dart';
-import 'package:baseapp/ui/user/views/login/model/login_request.dart';
-import 'package:baseapp/ui/user/views/login/model/login_response.dart';
-import 'package:baseapp/ui/user/views/signup/model/signup_request.dart';
-import 'package:baseapp/ui/user/views/signup/model/signup_response.dart';
+import 'package:community_alarm/ui/user/views/change_password/model/change_password_request.dart';
+import 'package:community_alarm/ui/user/views/forgot_password/model/forgot_password_request.dart';
+import 'package:community_alarm/ui/user/views/login/model/login_request.dart';
+import 'package:community_alarm/ui/user/views/login/model/login_response.dart';
+import 'package:community_alarm/ui/user/views/signup/model/signup_request.dart';
+import 'package:community_alarm/ui/user/views/signup/model/signup_response.dart';
 import 'package:dio/dio.dart';
 import 'package:injectable/injectable.dart';
 import 'package:retrofit/dio.dart';

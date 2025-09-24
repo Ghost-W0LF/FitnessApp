@@ -1,7 +1,7 @@
-import 'package:baseapp/app/app.locator.dart';
-import 'package:baseapp/base/base.dart';
-import 'package:baseapp/ui/user/views/signup/model/signup_data.dart';
-import 'package:baseapp/ui/user/views/signup/repository/signup_repository_impl.dart';
+import 'package:community_alarm/app/app.locator.dart';
+import 'package:community_alarm/base/base.dart';
+import 'package:community_alarm/ui/user/views/signup/model/signup_data.dart';
+import 'package:community_alarm/ui/user/views/signup/repository/signup_repository_impl.dart';
 import 'package:flutter/material.dart';
 
 /// ViewModel for the SignupView.

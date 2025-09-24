@@ -1,7 +1,7 @@
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:baseapp/base/base.dart';
-import 'package:baseapp/ui/common/ui_helpers.dart';
-import 'package:baseapp/ui/dialogs/error/error_dialog_model.dart';
+import 'package:community_alarm/base/base.dart';
+import 'package:community_alarm/ui/common/ui_helpers.dart';
+import 'package:community_alarm/ui/dialogs/error/error_dialog_model.dart';
 import 'package:flutter/material.dart';
 
 import 'package:stacked/stacked.dart';

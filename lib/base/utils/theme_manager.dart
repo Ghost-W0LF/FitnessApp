@@ -1,4 +1,4 @@
-import 'package:baseapp/base/base.dart';
+import 'package:community_alarm/base/base.dart';
 import 'package:flutter/material.dart';
 
 class ThemeManager with ChangeNotifier {

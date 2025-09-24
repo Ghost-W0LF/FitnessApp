@@ -1,4 +1,4 @@
-import 'package:baseapp/base/base.dart';
+import 'package:community_alarm/base/base.dart';
 import 'package:stacked/stacked.dart';
 
 class BaseAppViewModel extends BaseViewModel with DialogHelperMixin {

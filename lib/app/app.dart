@@ -1,13 +1,13 @@
-import 'package:baseapp/ui/bottom_sheets/notice/notice_sheet.dart';
-import 'package:baseapp/ui/dialogs/confirmation/confirmation_dialog.dart';
-import 'package:baseapp/ui/dialogs/error/error_dialog.dart';
-import 'package:baseapp/ui/dialogs/info_alert/info_alert_dialog.dart';
-import 'package:baseapp/ui/dialogs/progress/progress_dialog.dart';
-import 'package:baseapp/ui/dialogs/success/success_dialog.dart';
-import 'package:baseapp/ui/register/views/register/register_view.dart';
-import 'package:baseapp/ui/verify/views/verify/verify_view.dart';
-import 'package:baseapp/ui/views/home/home_view.dart';
-import 'package:baseapp/ui/views/startup/startup_view.dart';
+import 'package:community_alarm/ui/bottom_sheets/notice/notice_sheet.dart';
+import 'package:community_alarm/ui/dialogs/confirmation/confirmation_dialog.dart';
+import 'package:community_alarm/ui/dialogs/error/error_dialog.dart';
+import 'package:community_alarm/ui/dialogs/info_alert/info_alert_dialog.dart';
+import 'package:community_alarm/ui/dialogs/progress/progress_dialog.dart';
+import 'package:community_alarm/ui/dialogs/success/success_dialog.dart';
+import 'package:community_alarm/ui/register/views/register/register_view.dart';
+import 'package:community_alarm/ui/verify/views/verify/verify_view.dart';
+import 'package:community_alarm/ui/views/home/home_view.dart';
+import 'package:community_alarm/ui/views/startup/startup_view.dart';
 import 'package:stacked/stacked_annotations.dart';
 import 'package:stacked_services/stacked_services.dart';
 

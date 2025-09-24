@@ -1,5 +1,5 @@
-import 'package:baseapp/base/models/api_error.dart';
-import 'package:baseapp/network/api_error_utils.dart';
+import 'package:community_alarm/base/models/api_error.dart';
+import 'package:community_alarm/network/api_error_utils.dart';
 
 /// Base Result class
 /// [S] represents the type of the success value

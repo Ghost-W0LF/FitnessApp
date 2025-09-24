@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:baseapp/base/models/text_type.dart';
-import 'package:baseapp/base/utils/app_color.dart';
-import 'package:baseapp/base/utils/app_theme.dart';
+import 'package:community_alarm/base/models/text_type.dart';
+import 'package:community_alarm/base/utils/app_color.dart';
+import 'package:community_alarm/base/utils/app_theme.dart';
 
 /// Title text widget
 ///

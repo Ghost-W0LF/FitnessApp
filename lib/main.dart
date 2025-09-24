@@ -1,10 +1,10 @@
-import 'package:baseapp/app/app.bottomsheets.dart';
-import 'package:baseapp/app/app.dialogs.dart';
-import 'package:baseapp/app/app.locator.dart';
-import 'package:baseapp/app/app.router.dart';
-import 'package:baseapp/base/utils/app_theme.dart';
-import 'package:baseapp/base/utils/injector.dart';
-import 'package:baseapp/network/network.dart';
+import 'package:community_alarm/app/app.bottomsheets.dart';
+import 'package:community_alarm/app/app.dialogs.dart';
+import 'package:community_alarm/app/app.locator.dart';
+import 'package:community_alarm/app/app.router.dart';
+import 'package:community_alarm/base/utils/app_theme.dart';
+import 'package:community_alarm/base/utils/injector.dart';
+import 'package:community_alarm/network/network.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:overlay_support/overlay_support.dart';

@@ -1,7 +1,7 @@
-import 'package:baseapp/app/app.bottomsheets.dart';
-import 'package:baseapp/app/app.dialogs.dart';
-import 'package:baseapp/app/app.locator.dart';
-import 'package:baseapp/ui/common/app_strings.dart';
+import 'package:community_alarm/app/app.bottomsheets.dart';
+import 'package:community_alarm/app/app.dialogs.dart';
+import 'package:community_alarm/app/app.locator.dart';
+import 'package:community_alarm/ui/common/app_strings.dart';
 import 'package:stacked/stacked.dart';
 import 'package:stacked_services/stacked_services.dart';
 

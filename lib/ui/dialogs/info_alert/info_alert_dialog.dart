@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:baseapp/ui/common/app_colors.dart';
-import 'package:baseapp/ui/common/ui_helpers.dart';
+import 'package:community_alarm/ui/common/app_colors.dart';
+import 'package:community_alarm/ui/common/ui_helpers.dart';
 import 'package:stacked/stacked.dart';
 import 'package:stacked_services/stacked_services.dart';
 

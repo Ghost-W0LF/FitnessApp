@@ -1,5 +1,5 @@
-import 'package:baseapp/base/base.dart';
-import 'package:baseapp/ui/user/views/login/model/login_data.dart';
+import 'package:community_alarm/base/base.dart';
+import 'package:community_alarm/ui/user/views/login/model/login_data.dart';
 
 /// Abstract class for User module api calls
 ///

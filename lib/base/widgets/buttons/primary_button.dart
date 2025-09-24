@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:baseapp/base/base.dart';
-import 'package:baseapp/base/widgets/loading_indicator/loading_indicator.dart';
-import 'package:baseapp/base/widgets/text/body_text.dart';
+import 'package:community_alarm/base/base.dart';
+import 'package:community_alarm/base/widgets/loading_indicator/loading_indicator.dart';
+import 'package:community_alarm/base/widgets/text/body_text.dart';
 
 class PrimaryButton extends StatelessWidget {
   const PrimaryButton(

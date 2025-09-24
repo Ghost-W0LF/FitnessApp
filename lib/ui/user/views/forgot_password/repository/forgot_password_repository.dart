@@ -1,4 +1,4 @@
-import 'package:baseapp/base/base.dart';
+import 'package:community_alarm/base/base.dart';
 import 'package:retrofit/dio.dart';
 
 /// Abstract class for User module api calls

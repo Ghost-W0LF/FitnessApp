@@ -1,6 +1,6 @@
 import 'view_model/{{filename.lowerCase()}}_viewmodel.dart';
 import 'package:flutter/material.dart';
-import 'package:baseapp/base/base.dart';
+import 'package:community_alarm/base/base.dart';
 
 
 class {{filename.pascalCase()}}View extends BaseStackedView<{{filename.pascalCase()}}ViewModel> {

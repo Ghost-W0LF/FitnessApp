@@ -1,5 +1,5 @@
 import 'package:infinite_scroll_pagination/infinite_scroll_pagination.dart';
-import 'package:baseapp/base/base.dart';
+import 'package:community_alarm/base/base.dart';
 
 /// A base ViewModel for paginated views.
 ///
