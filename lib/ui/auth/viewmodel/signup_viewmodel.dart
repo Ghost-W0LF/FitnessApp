@@ -1,4 +1,5 @@
 import 'package:community_alarm/app/app.locator.dart';
+import 'package:community_alarm/app/app.router.dart';
 import 'package:community_alarm/base/base.dart';
 import 'package:community_alarm/ui/auth/repository/auth_repository.dart';
 import 'package:firebase_auth/firebase_auth.dart';
@@ -99,7 +100,7 @@ class SignupViewModel extends BaseAppViewModel {
         );
 
         // Navigate to dashboard after successful signup
-        _navigationService.replaceWith('/dashboard');
+        _navigationService.replaceWithDashboardView();
       } else {
         _logger.errorLog("Signup failed: No user returned");
         _showErrorDialog(
