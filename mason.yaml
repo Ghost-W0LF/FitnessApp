@@ -1,15 +1,15 @@
 bricks:
-  view:
-    path: ./mason_bricks/view
+  service:
+    path: ./mason_bricks/service
   childview:
     path: ./mason_bricks/childview
   integration_test:
-    path: mason_bricks/integration_test
+    path: ./mason_bricks/integration_test
   repo:
-    path: mason_bricks/repository
+    path: ./mason_bricks/repository
   service_retrofit:
-    path: mason_bricks/service_retrofit
-  service:
-    path: mason_bricks/service
+    path: ./mason_bricks/service_retrofit
   vm_widget:
-    path: mason_bricks/vm_widget
+    path: ./mason_bricks/vm_widget
+  view:
+    path: ./mason_bricks/view
