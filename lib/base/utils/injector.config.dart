@@ -13,6 +13,10 @@ import 'package:community_alarm/base/cache_storage_service/cache_storage_service
 import 'package:community_alarm/base/utils/alice/alice_config.dart' as _i222;
 import 'package:community_alarm/network/dio_service_module.dart' as _i205;
 import 'package:community_alarm/network/network.dart' as _i1057;
+import 'package:community_alarm/ui/auth/repository/auth_repository.dart'
+    as _i1019;
+import 'package:community_alarm/ui/auth/repository/auth_repository_impl.dart'
+    as _i918;
 import 'package:community_alarm/ui/user/services/user_service.dart' as _i809;
 import 'package:community_alarm/ui/user/views/change_password/repository/change_password_repository_impl.dart'
     as _i329;
@@ -58,6 +62,7 @@ extension GetItInjectableX on _i174.GetIt {
     gh.lazySingleton<_i596.CacheStorageService>(
         () => _i596.CacheStorageService());
     gh.lazySingleton<_i222.AliceConfig>(() => _i222.AliceConfig());
+    gh.lazySingleton<_i1019.AuthRepository>(() => _i918.AuthRepositoryImpl());
     gh.lazySingleton<_i809.UserService>(
         () => _i809.UserService(gh<_i361.Dio>()));
     return this;

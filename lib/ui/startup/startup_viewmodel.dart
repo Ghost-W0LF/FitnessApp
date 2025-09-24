@@ -1,6 +1,7 @@
 import 'package:community_alarm/app/app.locator.dart';
 import 'package:community_alarm/app/app.router.dart';
 import 'package:community_alarm/base/utils/alice/alice_config.dart';
+import 'package:firebase_auth/firebase_auth.dart';
 import 'package:stacked/stacked.dart';
 import 'package:stacked_services/stacked_services.dart';
 
@@ -10,10 +11,17 @@ class StartupViewModel extends BaseViewModel {
   // Place anything here that needs to happen before we get into the application
   Future runStartupLogic() async {
     AliceConfig().setAppNavigatorKey();
-    await Future.delayed(const Duration(seconds: 3));
+    await Future.delayed(const Duration(seconds: 2));
 
-    // This is where you can make decisions on where your app should navigate when
-    // you have custom startup logic
-    _navigationService.replaceWithDashboardView();
+    // Check if user is already authenticated
+    final currentUser = FirebaseAuth.instance.currentUser;
+
+    if (currentUser != null) {
+      // User is already logged in, navigate to dashboard
+      _navigationService.replaceWithDashboardView();
+    } else {
+      // User is not logged in, navigate to login
+      _navigationService.replaceWithLoginView();
+    }
   }
 }
