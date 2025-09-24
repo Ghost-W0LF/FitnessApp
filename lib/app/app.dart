@@ -5,9 +5,8 @@ import 'package:community_alarm/ui/dialogs/info_alert/info_alert_dialog.dart';
 import 'package:community_alarm/ui/dialogs/progress/progress_dialog.dart';
 import 'package:community_alarm/ui/dialogs/success/success_dialog.dart';
 import 'package:community_alarm/ui/register/views/register/register_view.dart';
+import 'package:community_alarm/ui/startup/startup_view.dart';
 import 'package:community_alarm/ui/verify/views/verify/verify_view.dart';
-import 'package:community_alarm/ui/views/home/home_view.dart';
-import 'package:community_alarm/ui/views/startup/startup_view.dart';
 import 'package:stacked/stacked_annotations.dart';
 import 'package:stacked_services/stacked_services.dart';
 
@@ -17,7 +16,6 @@ import '../ui/dashboard/views/dashboard/dashboard_view.dart';
 @StackedApp(
   logger: StackedLogger(),
   routes: [
-    MaterialRoute(page: HomeView),
     MaterialRoute(page: StartupView),
     MaterialRoute(page: DashboardView),
     MaterialRoute(page: RegisterView),

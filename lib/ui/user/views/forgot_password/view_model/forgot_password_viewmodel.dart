@@ -1,7 +1,5 @@
 import 'package:community_alarm/app/app.locator.dart';
-import 'package:community_alarm/app/app.router.dart';
 import 'package:community_alarm/base/base.dart';
-import 'package:community_alarm/base/utils/base_app_viewmodel.dart';
 import 'package:community_alarm/ui/user/views/forgot_password/repository/forgot_password_repository_impl.dart';
 import 'package:flutter/material.dart';
 import 'package:retrofit/dio.dart';
@@ -34,7 +32,7 @@ class ForgotPasswordViewModel extends BaseAppViewModel {
       await showBaseSuccessDialog(
           message: "An email has been successfully sent to your email address",
           title: "Success");
-      Go.router.clearStackAndShow(Routes.homeView);
+      // Go.router.clearStackAndShow(Routes.homeView);
     } else if (result is Failure<HttpResponse, Exception>) {
       await showBaseApiErrorDialog(
           message:

@@ -1,5 +1,4 @@
 import 'package:community_alarm/app/app.locator.dart';
-import 'package:community_alarm/app/app.router.dart';
 import 'package:community_alarm/base/base.dart';
 import 'package:community_alarm/ui/user/views/login/model/login_data.dart';
 import 'package:community_alarm/ui/user/views/login/repository/login_repository_impl.dart';
@@ -47,7 +46,7 @@ class LoginViewModel extends BaseAppViewModel {
       await showBaseSuccessDialog(
           title: "Login Successful",
           message: "You have been successfully logged in");
-      Go.router.clearStackAndShow(Routes.homeView);
+      // Go.router.clearStackAndShow(Routes.homeView);
     } else if (result is Failure<LoginData, Exception>) {
       _logger.errorLog("Unsuccessful Login");
       showBaseApiErrorDialog(
