@@ -51,7 +51,7 @@ class DefaultFirebaseOptions {
 
   static const FirebaseOptions android = FirebaseOptions(
     apiKey: 'AIzaSyA4-nY8ihXZfmnbj7YTCa6cbN5N8a84An0',
-    appId: '1:856748849625:android:6ffc4f4fd6d4af174d41c8',
+    appId: '1:856748849625:android:c5b1963c789f21e84d41c8',
     messagingSenderId: '856748849625',
     projectId: 'community-alarm-186d4',
     storageBucket: 'community-alarm-186d4.firebasestorage.app',
@@ -59,10 +59,11 @@ class DefaultFirebaseOptions {
 
   static const FirebaseOptions ios = FirebaseOptions(
     apiKey: 'AIzaSyD9Z1f230itv0rFpMAMvVAEI-T4earpZas',
-    appId: '1:856748849625:ios:dcdae22250ddfc614d41c8',
+    appId: '1:856748849625:ios:ad9c4c6dab64e5544d41c8',
     messagingSenderId: '856748849625',
     projectId: 'community-alarm-186d4',
     storageBucket: 'community-alarm-186d4.firebasestorage.app',
-    iosBundleId: 'com.awecode.baseproject',
+    iosBundleId: 'com.awecode.communityapp',
   );
+
 }

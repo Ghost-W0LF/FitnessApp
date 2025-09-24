@@ -9,7 +9,7 @@
 	<key>PLIST_VERSION</key>
 	<string>1</string>
 	<key>BUNDLE_ID</key>
-	<string>com.awecode.baseproject</string>
+	<string>com.awecode.communityapp</string>
 	<key>PROJECT_ID</key>
 	<string>community-alarm-186d4</string>
 	<key>STORAGE_BUCKET</key>
@@ -25,6 +25,6 @@
 	<key>IS_SIGNIN_ENABLED</key>
 	<true></true>
 	<key>GOOGLE_APP_ID</key>
-	<string>1:856748849625:ios:dcdae22250ddfc614d41c8</string>
+	<string>1:856748849625:ios:ad9c4c6dab64e5544d41c8</string>
 </dict>
 </plist>

@@ -7,9 +7,9 @@
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:856748849625:android:6ffc4f4fd6d4af174d41c8",
+        "mobilesdk_app_id": "1:856748849625:android:c5b1963c789f21e84d41c8",
         "android_client_info": {
-          "package_name": "com.awecode.baseproject"
+          "package_name": "com.awecode.communityapp"
         }
       },
       "oauth_client": [],
