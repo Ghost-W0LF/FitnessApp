@@ -1,0 +1,5 @@
+---
+description: Follow MVVM and remember to use UI kit from base folder. When updating anything in flow/tech, remember to update in cursor.md as well.
+globs:
+alwaysApply: true
+---
