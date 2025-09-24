@@ -21,6 +21,9 @@ abstract class AuthRepository {
     required String password,
   });
 
+  /// Updates the display name of the current user.
+  Future<void> updateDisplayName(String displayName);
+
   /// Sends a password reset email to the given email address.
   ///
   /// Returns true if successful, false otherwise.

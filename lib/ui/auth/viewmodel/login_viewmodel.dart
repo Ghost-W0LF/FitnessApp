@@ -1,4 +1,5 @@
 import 'package:community_alarm/app/app.locator.dart';
+import 'package:community_alarm/app/app.router.dart';
 import 'package:community_alarm/base/base.dart';
 import 'package:community_alarm/ui/auth/repository/auth_repository.dart';
 import 'package:firebase_auth/firebase_auth.dart';
@@ -123,9 +124,9 @@ class LoginViewModel extends BaseAppViewModel {
     );
   }
 
-  /// Navigates to the registration screen.
+  /// Navigates to the signup screen.
   void navigateToRegister() {
-    _navigationService.navigateTo('/register');
+    _navigationService.navigateToSignupView();
   }
 
   /// Navigates to the forgot password screen.
