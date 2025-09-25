@@ -59,18 +59,24 @@ logger: ^2.4.0
 ## Architecture (Strict MVVM with Stacked)
 
 - **View** – Widgets only (no logic).
-- **ViewModel** – Business logic + state. Talks to repositories only.
-- **Repository** – Orchestrates data (Firestore/FCM/Dynamic Links). No UI code.
-- **Service** – Low-level integration (e.g., Firestore wrappers) if needed.
+- **ViewModel** – Business logic + state. Calls repository functions only.
+- **Repository** – Calls service functions + business logic. No direct Firebase calls.
+- **Service** – Pure API calls (Firebase operations). No business logic.
 - **Base** – UI kit, helpers, shared models, storage, mixins.
 - **DI** – `injectable` + `get_it` for service locator.
 - **Routing & UI services** – `stacked_services` (navigation, dialogs, bottom sheets).
 
+**Correct Flow:**
+1. **Service** → Pure API calls (Firebase operations)
+2. **Repository** → Calls service functions + business logic
+3. **ViewModel** → Calls repository functions
+
 **Rules**
 1. No Firebase calls directly in ViewModels → use Repositories.
-2. All reusable widgets **must** live under `/base/widgets/`.
-3. Feature folders are isolated and follow the same internal structure.
-4. Keep network/retrofit present for future REST, but Firebase is current source of truth.
+2. No Firebase calls directly in Repositories → use Services.
+3. All reusable widgets **must** live under `/base/widgets/`.
+4. Feature folders are isolated and follow the same internal structure.
+5. Keep network/retrofit present for future REST, but Firebase is current source of truth.
 
 ---
 
@@ -321,38 +327,48 @@ https://<yourapp>.page.link/?link=https://yourdomain.com/invite?inviteId=<id>&ap
 
 ## Repository Contracts (Strict Interfaces)
 
-**`community_repository.dart`**
+**Repository Pattern:**
+- Repository interfaces define business operations
+- Repository implementations call service functions + add business logic
+- Services contain pure Firebase API calls
+
+**`community_repository.dart` (Interface)**
 ```dart
 abstract class CommunityRepository {
-  Future<String> createCommunity({required String name});
-  Future<void> joinWithInvite({required String inviteId});
-  Stream<List<MemberModel>> watchMembers(String communityId);
+  Future<String> createCommunity(String name);
+  Future<void> joinWithInvite(String inviteId);
   Future<void> leaveCommunity(String communityId);
-  Future<String> createInvite(String communityId, {Duration ttl});
+  Future<String> createInvite(String communityId, {Duration? ttl});
+  Future<List<Map<String, dynamic>>> getUserCommunities();
+  Future<Map<String, dynamic>?> getCommunityById(String communityId);
 }
 ```
 
-**`alert_repository.dart`**
+**`community_repository_impl.dart` (Implementation)**
 ```dart
-abstract class AlertRepository {
-  Future<String> triggerAlert(String communityId, {String? note});
-  Future<void> clearAlert(String alertId);
-  Stream<AlertModel?> watchActiveAlert(String communityId);
+class CommunityRepositoryImpl implements CommunityRepository {
+  final CommunityService _communityService = locator<CommunityService>();
+  
+  @override
+  Future<String> createCommunity(String name) async {
+    // Business logic: validation, duplicate checking
+    // Calls: _communityService.createCommunityDocument()
+  }
 }
 ```
 
-**`alert_service.dart` (helpers)**
+**`community_service.dart` (Pure API Calls)**
 ```dart
-abstract class AlertService {
-  Future<void> sendEmergencyFCM({
-    required String communityId,
-    required String alertId,
-  });
-
-  Future<void> sendClearFCM({
-    required String communityId,
-    required String alertId,
-  });
+class CommunityService {
+  final FirebaseFirestore _firestore = FirebaseFirestore.instance;
+  
+  Future<DocumentReference> createCommunityDocument(Map<String, dynamic> data) async {
+    return await _firestore.collection('communities').add(data);
+  }
+  
+  Future<void> updateCommunityDocument(String id, Map<String, dynamic> data) async {
+    await _firestore.collection('communities').doc(id).update(data);
+  }
 }
 ```
 

@@ -1,6 +1,9 @@
 import 'package:community_alarm/ui/auth/views/login_view.dart';
 import 'package:community_alarm/ui/auth/views/signup_view.dart';
 import 'package:community_alarm/ui/bottom_sheets/notice/notice_sheet.dart';
+import 'package:community_alarm/ui/community/repositories/community_repository_impl.dart';
+import 'package:community_alarm/ui/community/services/community_service.dart';
+import 'package:community_alarm/ui/community/views/add_community/add_community_view.dart';
 import 'package:community_alarm/ui/dialogs/confirmation/confirmation_dialog.dart';
 import 'package:community_alarm/ui/dialogs/error/error_dialog.dart';
 import 'package:community_alarm/ui/dialogs/info_alert/info_alert_dialog.dart';
@@ -22,6 +25,7 @@ import '../ui/dashboard/views/dashboard/dashboard_view.dart';
     MaterialRoute(page: LoginView),
     MaterialRoute(page: SignupView),
     MaterialRoute(page: DashboardView),
+    MaterialRoute(page: AddCommunityView),
     MaterialRoute(page: RegisterView),
     MaterialRoute(page: VerifyView),
     // @stacked-route
@@ -30,6 +34,8 @@ import '../ui/dashboard/views/dashboard/dashboard_view.dart';
     LazySingleton(classType: BottomSheetService),
     LazySingleton(classType: DialogService),
     LazySingleton(classType: NavigationService),
+    LazySingleton(classType: CommunityService),
+    LazySingleton(classType: CommunityRepositoryImpl),
     // @stacked-service
   ],
   bottomsheets: [

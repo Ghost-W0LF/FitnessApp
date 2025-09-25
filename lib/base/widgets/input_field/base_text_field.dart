@@ -103,7 +103,7 @@ class BaseTextField extends StatelessWidget {
   /// Use [titleText] to add a text wigget above our field
   const BaseTextField({
     /// Creates a [FormField] that contains a [TextField].
-    Key? key,
+    super.key,
     this.labelText,
     this.maxLength,
     this.controller,
@@ -129,7 +129,7 @@ class BaseTextField extends StatelessWidget {
     this.focusNode,
     this.maxLines = 1,
     this.fillColor = Colors.white,
-  }) : super(key: key);
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -145,12 +145,7 @@ class BaseTextField extends StatelessWidget {
             initialValue: initialValue,
             onTap: onTap,
             onSaved: onSaved,
-            style: textStyle ??
-                ((enabled == true)
-                    ? AppTheme.bodySmallTextStyle(context)
-                        ?.copyWith(color: AppColor.whiteColor)
-                    : AppTheme.bodySmallTextStyle(context)
-                        ?.copyWith(color: AppColor.whiteColor)),
+            style: textStyle ?? AppTheme.bodySmallTextStyle(context),
             maxLength: maxLength,
             maxLines: maxLines,
             inputFormatters: inputFormatters,
@@ -186,7 +181,8 @@ class BaseTextField extends StatelessWidget {
               ),
               enabledBorder: OutlineInputBorder(
                 borderSide: BorderSide(
-                    color: AppTheme.onSurfaceColor(context).withOpacity(0.4),
+                    color:
+                        AppTheme.onSurfaceColor(context).withValues(alpha: 0.4),
                     width: 0.5.w),
                 borderRadius:
                     BorderRadius.circular(UIHelper.cornerRadiusTinySize),
