@@ -66,7 +66,7 @@ class LoginViewModel extends BaseAppViewModel {
         _logger.debugLog("Login successful for user: ${result.uid}");
 
         // Navigate to dashboard after successful login
-        _navigationService.replaceWith('/dashboard');
+        _navigationService.replaceWithDashboardView();
       } else {
         _logger.errorLog("Login failed: No user returned");
         _showErrorDialog(
