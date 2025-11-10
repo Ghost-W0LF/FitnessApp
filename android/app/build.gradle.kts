@@ -1,3 +1,6 @@
+import java.text.SimpleDateFormat
+import java.util.Date
+
 plugins {
     id("com.android.application")
     // START: FlutterFire Configuration
@@ -29,10 +32,10 @@ android {
         applicationId = "com.awecode.communityapp"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
-        minSdk = 23
+        minSdk = flutter.minSdkVersion
         targetSdk = 35
-        versionCode = 1
-        versionName = "1.0.0"
+        versionCode = flutter.versionCode
+        versionName = flutter.versionName
     }
 
     buildTypes {
@@ -42,11 +45,23 @@ android {
             signingConfig = signingConfigs.getByName("debug")
         }
     }
+        applicationVariants.all {
+        outputs.all {
+            //TODO: Change the app name to the actual app name
+            val appName = "baseapp"
+            val versionName = versionName
+            val dateTime = SimpleDateFormat("yyyy-MM-dd_HH-mm")
+                .format(Date())
+
+            val newApkName = "${appName}_${dateTime}_v${versionName}.apk"
+
+            (this as com.android.build.gradle.internal.api.BaseVariantOutputImpl).outputFileName = newApkName
+        }
+    }
 }
 dependencies {
     coreLibraryDesugaring("com.android.tools:desugar_jdk_libs:2.1.4")
 }
-
 flutter {
     source = "../.."
 }
