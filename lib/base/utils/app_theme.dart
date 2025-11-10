@@ -387,7 +387,7 @@ class AppTheme {
     return Theme.of(context).buttonTheme;
   }
 
-  static AppBarTheme appBarTheme(BuildContext context) {
+  static AppBarThemeData appBarTheme(BuildContext context) {
     return Theme.of(context).appBarTheme;
   }
 
