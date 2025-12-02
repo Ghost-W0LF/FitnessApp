@@ -158,18 +158,20 @@ class BaseTextField extends StatelessWidget {
             focusNode: focusNode,
             decoration: InputDecoration(
               errorMaxLines: 2,
-              labelText: labelText ?? "",
-              hintText: hintText ?? "",
+              labelText: labelText,
+              hintText: hintText,
               suffixIcon: suffixIcon,
               contentPadding: contentPadding ??
                   UIHelper.paddingHorizontal(spacing: Spacing.medium),
               hintStyle: AppTheme.bodySmallTextStyle(context)
                   ?.copyWith(color: AppColor.whiteColor),
               labelStyle: AppTheme.bodySmallTextStyle(context),
-              errorStyle: AppTheme.bodySmallTextStyle(context),
+              errorStyle: AppTheme.bodySmallTextStyle(
+                context,
+              )?.copyWith(color: Colors.red),
               errorBorder: OutlineInputBorder(
                 borderSide: BorderSide(
-                    color: AppTheme.primaryColor(context), width: 0.5.w),
+                    color: Colors.red, width: 0.5.w),
                 borderRadius:
                     BorderRadius.circular(UIHelper.cornerRadiusTinySize),
               ),
