@@ -11,6 +11,8 @@
 // ignore_for_file: no_leading_underscores_for_library_prefixes
 import 'package:community_alarm/base/cache_storage_service/cache_storage_service.dart'
     as _i596;
+import 'package:community_alarm/base/cache_storage_service/repository/cache_repository_impl.dart'
+    as _i527;
 import 'package:community_alarm/base/utils/alice/alice_config.dart' as _i222;
 import 'package:community_alarm/network/dio_service_module.dart' as _i205;
 import 'package:community_alarm/network/network.dart' as _i1057;
@@ -56,6 +58,9 @@ extension GetItInjectableX on _i174.GetIt {
       () => _i596.CacheStorageService(),
     );
     gh.lazySingleton<_i222.AliceConfig>(() => _i222.AliceConfig());
+    gh.lazySingleton<_i527.CacheStorageRepositoryImpl>(
+      () => _i527.CacheStorageRepositoryImpl(),
+    );
     gh.lazySingleton<_i809.UserService>(
       () => _i809.UserService.new(gh<_i361.Dio>()),
     );
