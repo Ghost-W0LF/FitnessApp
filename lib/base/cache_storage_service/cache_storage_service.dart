@@ -14,7 +14,7 @@ class CacheStorageService {
   final String _true = "true";
   final String _false = "false";
   final String _hasRunBefore = "hasRunBefore";
-
+  final String _fcmToken = "fcmToken";
   final _storage = const FlutterSecureStorage();
 
   Future<void> saveLoginResponse(LoginData response) async {
@@ -50,6 +50,26 @@ class CacheStorageService {
 
   Future<String?> fetchToken() async {
     return await _storage.read(key: _token);
+  }
+
+  Future<String?> fetchFcmToken() async {
+    return await _storage.read(key: _fcmToken);
+  }
+
+  Future<void> saveFcmToken(String token) async {
+    await _storage.write(key: _fcmToken, value: token);
+  }
+
+  Future<void> deleteFcmToken() async {
+    await _storage.delete(key: _fcmToken);
+  }
+
+  Future<bool> fetchHasRunBefore() async {
+    return await _storage.read(key: _hasRunBefore) == "true";
+  }
+
+  Future<void> saveHasRunBefore() async {
+    await _storage.write(key: _hasRunBefore, value: "true");
   }
 
   Future<void> deleteLoginResponse() async {
