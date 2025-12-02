@@ -21,7 +21,7 @@ class StartupViewModel extends BaseViewModel {
       _navigationService.replaceWithDashboardView();
     } else {
       // User is not logged in, navigate to login
-      _navigationService.replaceWithLoginView();
+      
     }
   }
 }
