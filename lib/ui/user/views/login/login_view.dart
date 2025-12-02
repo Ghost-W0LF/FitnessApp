@@ -1,3 +1,4 @@
+import 'package:community_alarm/base/widgets/scaffold/base_app_scaffold.dart';
 import 'package:flutter/material.dart';
 import 'package:community_alarm/base/base.dart';
 
@@ -17,7 +18,7 @@ class LoginView extends BaseStackedView<LoginViewModel> {
     LoginViewModel viewModel,
     Widget? child,
   ) {
-    return const Scaffold(body: LoginBodyWidget());
+    return BaseAppScaffold(body: LoginBodyWidget());
   }
 
   @override
