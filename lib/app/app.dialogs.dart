@@ -1,3 +1,4 @@
+// dart format width=80
 // GENERATED CODE - DO NOT MODIFY BY HAND
 
 // **************************************************************************
@@ -13,13 +14,7 @@ import '../ui/dialogs/info_alert/info_alert_dialog.dart';
 import '../ui/dialogs/progress/progress_dialog.dart';
 import '../ui/dialogs/success/success_dialog.dart';
 
-enum DialogType {
-  error,
-  progress,
-  confirmation,
-  success,
-  infoAlert,
-}
+enum DialogType { error, progress, confirmation, success, infoAlert }
 
 void setupDialogUi() {
   final dialogService = locator<DialogService>();
