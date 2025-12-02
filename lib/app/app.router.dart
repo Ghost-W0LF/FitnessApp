@@ -11,11 +11,13 @@ import 'package:community_alarm/ui/dashboard/views/dashboard/dashboard_view.dart
 import 'package:community_alarm/ui/register/views/register/register_view.dart'
     as _i4;
 import 'package:community_alarm/ui/startup/startup_view.dart' as _i2;
+import 'package:community_alarm/ui/user/views/login/login_view.dart' as _i6;
+import 'package:community_alarm/ui/user/views/signup/signup_view.dart' as _i7;
 import 'package:community_alarm/ui/verify/views/verify/verify_view.dart' as _i5;
-import 'package:flutter/material.dart' as _i6;
+import 'package:flutter/material.dart' as _i8;
 import 'package:flutter/material.dart';
 import 'package:stacked/stacked.dart' as _i1;
-import 'package:stacked_services/stacked_services.dart' as _i7;
+import 'package:stacked_services/stacked_services.dart' as _i9;
 
 class Routes {
   static const startupView = '/startup-view';
@@ -26,11 +28,17 @@ class Routes {
 
   static const verifyView = '/verify-view';
 
+  static const loginView = '/login-view';
+
+  static const signupView = '/signup-view';
+
   static const all = <String>{
     startupView,
     dashboardView,
     registerView,
     verifyView,
+    loginView,
+    signupView,
   };
 }
 
@@ -40,6 +48,8 @@ class StackedRouter extends _i1.RouterBase {
     _i1.RouteDef(Routes.dashboardView, page: _i3.DashboardView),
     _i1.RouteDef(Routes.registerView, page: _i4.RegisterView),
     _i1.RouteDef(Routes.verifyView, page: _i5.VerifyView),
+    _i1.RouteDef(Routes.loginView, page: _i6.LoginView),
+    _i1.RouteDef(Routes.signupView, page: _i7.SignupView),
   ];
 
   final _pagesMap = <Type, _i1.StackedRouteFactory>{
@@ -47,7 +57,7 @@ class StackedRouter extends _i1.RouterBase {
       final args = data.getArgs<StartupViewArguments>(
         orElse: () => const StartupViewArguments(),
       );
-      return _i6.MaterialPageRoute<dynamic>(
+      return _i8.MaterialPageRoute<dynamic>(
         builder: (context) => _i2.StartupView(key: args.key),
         settings: data,
       );
@@ -56,7 +66,7 @@ class StackedRouter extends _i1.RouterBase {
       final args = data.getArgs<DashboardViewArguments>(
         orElse: () => const DashboardViewArguments(),
       );
-      return _i6.MaterialPageRoute<dynamic>(
+      return _i8.MaterialPageRoute<dynamic>(
         builder: (context) => _i3.DashboardView(key: args.key),
         settings: data,
       );
@@ -65,7 +75,7 @@ class StackedRouter extends _i1.RouterBase {
       final args = data.getArgs<RegisterViewArguments>(
         orElse: () => const RegisterViewArguments(),
       );
-      return _i6.MaterialPageRoute<dynamic>(
+      return _i8.MaterialPageRoute<dynamic>(
         builder: (context) => _i4.RegisterView(key: args.key),
         settings: data,
       );
@@ -74,8 +84,26 @@ class StackedRouter extends _i1.RouterBase {
       final args = data.getArgs<VerifyViewArguments>(
         orElse: () => const VerifyViewArguments(),
       );
-      return _i6.MaterialPageRoute<dynamic>(
+      return _i8.MaterialPageRoute<dynamic>(
         builder: (context) => _i5.VerifyView(key: args.key),
+        settings: data,
+      );
+    },
+    _i6.LoginView: (data) {
+      final args = data.getArgs<LoginViewArguments>(
+        orElse: () => const LoginViewArguments(),
+      );
+      return _i8.MaterialPageRoute<dynamic>(
+        builder: (context) => _i6.LoginView(key: args.key),
+        settings: data,
+      );
+    },
+    _i7.SignupView: (data) {
+      final args = data.getArgs<SignupViewArguments>(
+        orElse: () => const SignupViewArguments(),
+      );
+      return _i8.MaterialPageRoute<dynamic>(
+        builder: (context) => _i7.SignupView(key: args.key),
         settings: data,
       );
     },
@@ -91,7 +119,7 @@ class StackedRouter extends _i1.RouterBase {
 class StartupViewArguments {
   const StartupViewArguments({this.key});
 
-  final _i6.Key? key;
+  final _i8.Key? key;
 
   @override
   String toString() {
@@ -113,7 +141,7 @@ class StartupViewArguments {
 class DashboardViewArguments {
   const DashboardViewArguments({this.key});
 
-  final _i6.Key? key;
+  final _i8.Key? key;
 
   @override
   String toString() {
@@ -135,7 +163,7 @@ class DashboardViewArguments {
 class RegisterViewArguments {
   const RegisterViewArguments({this.key});
 
-  final _i6.Key? key;
+  final _i8.Key? key;
 
   @override
   String toString() {
@@ -157,7 +185,7 @@ class RegisterViewArguments {
 class VerifyViewArguments {
   const VerifyViewArguments({this.key});
 
-  final _i6.Key? key;
+  final _i8.Key? key;
 
   @override
   String toString() {
@@ -176,9 +204,53 @@ class VerifyViewArguments {
   }
 }
 
-extension NavigatorStateExtension on _i7.NavigationService {
+class LoginViewArguments {
+  const LoginViewArguments({this.key});
+
+  final _i8.Key? key;
+
+  @override
+  String toString() {
+    return '{"key": "$key"}';
+  }
+
+  @override
+  bool operator ==(covariant LoginViewArguments other) {
+    if (identical(this, other)) return true;
+    return other.key == key;
+  }
+
+  @override
+  int get hashCode {
+    return key.hashCode;
+  }
+}
+
+class SignupViewArguments {
+  const SignupViewArguments({this.key});
+
+  final _i8.Key? key;
+
+  @override
+  String toString() {
+    return '{"key": "$key"}';
+  }
+
+  @override
+  bool operator ==(covariant SignupViewArguments other) {
+    if (identical(this, other)) return true;
+    return other.key == key;
+  }
+
+  @override
+  int get hashCode {
+    return key.hashCode;
+  }
+}
+
+extension NavigatorStateExtension on _i9.NavigationService {
   Future<dynamic> navigateToStartupView({
-    _i6.Key? key,
+    _i8.Key? key,
     int? routerId,
     bool preventDuplicates = true,
     Map<String, String>? parameters,
@@ -196,7 +268,7 @@ extension NavigatorStateExtension on _i7.NavigationService {
   }
 
   Future<dynamic> navigateToDashboardView({
-    _i6.Key? key,
+    _i8.Key? key,
     int? routerId,
     bool preventDuplicates = true,
     Map<String, String>? parameters,
@@ -214,7 +286,7 @@ extension NavigatorStateExtension on _i7.NavigationService {
   }
 
   Future<dynamic> navigateToRegisterView({
-    _i6.Key? key,
+    _i8.Key? key,
     int? routerId,
     bool preventDuplicates = true,
     Map<String, String>? parameters,
@@ -232,7 +304,7 @@ extension NavigatorStateExtension on _i7.NavigationService {
   }
 
   Future<dynamic> navigateToVerifyView({
-    _i6.Key? key,
+    _i8.Key? key,
     int? routerId,
     bool preventDuplicates = true,
     Map<String, String>? parameters,
@@ -249,8 +321,44 @@ extension NavigatorStateExtension on _i7.NavigationService {
     );
   }
 
+  Future<dynamic> navigateToLoginView({
+    _i8.Key? key,
+    int? routerId,
+    bool preventDuplicates = true,
+    Map<String, String>? parameters,
+    Widget Function(BuildContext, Animation<double>, Animation<double>, Widget)?
+    transition,
+  }) async {
+    return navigateTo<dynamic>(
+      Routes.loginView,
+      arguments: LoginViewArguments(key: key),
+      id: routerId,
+      preventDuplicates: preventDuplicates,
+      parameters: parameters,
+      transition: transition,
+    );
+  }
+
+  Future<dynamic> navigateToSignupView({
+    _i8.Key? key,
+    int? routerId,
+    bool preventDuplicates = true,
+    Map<String, String>? parameters,
+    Widget Function(BuildContext, Animation<double>, Animation<double>, Widget)?
+    transition,
+  }) async {
+    return navigateTo<dynamic>(
+      Routes.signupView,
+      arguments: SignupViewArguments(key: key),
+      id: routerId,
+      preventDuplicates: preventDuplicates,
+      parameters: parameters,
+      transition: transition,
+    );
+  }
+
   Future<dynamic> replaceWithStartupView({
-    _i6.Key? key,
+    _i8.Key? key,
     int? routerId,
     bool preventDuplicates = true,
     Map<String, String>? parameters,
@@ -268,7 +376,7 @@ extension NavigatorStateExtension on _i7.NavigationService {
   }
 
   Future<dynamic> replaceWithDashboardView({
-    _i6.Key? key,
+    _i8.Key? key,
     int? routerId,
     bool preventDuplicates = true,
     Map<String, String>? parameters,
@@ -286,7 +394,7 @@ extension NavigatorStateExtension on _i7.NavigationService {
   }
 
   Future<dynamic> replaceWithRegisterView({
-    _i6.Key? key,
+    _i8.Key? key,
     int? routerId,
     bool preventDuplicates = true,
     Map<String, String>? parameters,
@@ -304,7 +412,7 @@ extension NavigatorStateExtension on _i7.NavigationService {
   }
 
   Future<dynamic> replaceWithVerifyView({
-    _i6.Key? key,
+    _i8.Key? key,
     int? routerId,
     bool preventDuplicates = true,
     Map<String, String>? parameters,
@@ -314,6 +422,42 @@ extension NavigatorStateExtension on _i7.NavigationService {
     return replaceWith<dynamic>(
       Routes.verifyView,
       arguments: VerifyViewArguments(key: key),
+      id: routerId,
+      preventDuplicates: preventDuplicates,
+      parameters: parameters,
+      transition: transition,
+    );
+  }
+
+  Future<dynamic> replaceWithLoginView({
+    _i8.Key? key,
+    int? routerId,
+    bool preventDuplicates = true,
+    Map<String, String>? parameters,
+    Widget Function(BuildContext, Animation<double>, Animation<double>, Widget)?
+    transition,
+  }) async {
+    return replaceWith<dynamic>(
+      Routes.loginView,
+      arguments: LoginViewArguments(key: key),
+      id: routerId,
+      preventDuplicates: preventDuplicates,
+      parameters: parameters,
+      transition: transition,
+    );
+  }
+
+  Future<dynamic> replaceWithSignupView({
+    _i8.Key? key,
+    int? routerId,
+    bool preventDuplicates = true,
+    Map<String, String>? parameters,
+    Widget Function(BuildContext, Animation<double>, Animation<double>, Widget)?
+    transition,
+  }) async {
+    return replaceWith<dynamic>(
+      Routes.signupView,
+      arguments: SignupViewArguments(key: key),
       id: routerId,
       preventDuplicates: preventDuplicates,
       parameters: parameters,
