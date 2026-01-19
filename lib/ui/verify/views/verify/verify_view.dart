@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:community_alarm/base/utils/base_stacked_view.dart';
-import 'package:community_alarm/base/widgets/appbar/base_appbar.dart';
-import 'package:community_alarm/base/widgets/default_scaffold.dart';
+import 'package:base_project/base/utils/base_stacked_view.dart';
+import 'package:base_project/base/widgets/appbar/base_appbar.dart';
+import 'package:base_project/base/widgets/default_scaffold.dart';
 
 import 'view_model/verify_viewmodel.dart';
 

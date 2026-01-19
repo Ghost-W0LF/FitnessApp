@@ -1,7 +1,7 @@
 library;
 
-import 'package:community_alarm/base/utils/route_helper.dart';
-import 'package:community_alarm/base/widgets/text/body_text.dart';
+import 'package:base_project/base/utils/route_helper.dart';
+import 'package:base_project/base/widgets/text/body_text.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';

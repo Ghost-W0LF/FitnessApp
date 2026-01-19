@@ -1,5 +1,5 @@
-import 'package:community_alarm/app/app.locator.dart';
-import 'package:community_alarm/base/cache_storage_service/repository/cache_repository_impl.dart';
+import 'package:base_project/app/app.locator.dart';
+import 'package:base_project/base/cache_storage_service/repository/cache_repository_impl.dart';
 
 class CacheHelper {
   CacheHelper._();

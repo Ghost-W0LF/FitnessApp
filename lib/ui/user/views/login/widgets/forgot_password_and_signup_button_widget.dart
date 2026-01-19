@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:community_alarm/base/base.dart';
-import 'package:community_alarm/base/widgets/text/body_text.dart';
+import 'package:base_project/base/base.dart';
+import 'package:base_project/base/widgets/text/body_text.dart';
 
 /// A widget that provides a row of buttons for "Forgot Password?" and "Sign Up".
 ///

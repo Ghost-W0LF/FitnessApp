@@ -1,9 +1,9 @@
-import 'package:community_alarm/base/widgets/buttons/primary_button.dart';
-import 'package:community_alarm/base/widgets/input_field/base_text_field.dart';
-import 'package:community_alarm/base/widgets/text/body_text.dart';
+import 'package:base_project/base/widgets/buttons/primary_button.dart';
+import 'package:base_project/base/widgets/input_field/base_text_field.dart';
+import 'package:base_project/base/widgets/text/body_text.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:community_alarm/base/base.dart';
-import 'package:community_alarm/ui/user/views/signup/view_model/signup_viewmodel.dart';
+import 'package:base_project/base/base.dart';
+import 'package:base_project/ui/user/views/signup/view_model/signup_viewmodel.dart';
 import 'package:flutter/material.dart';
 import 'package:stacked/stacked.dart';
 

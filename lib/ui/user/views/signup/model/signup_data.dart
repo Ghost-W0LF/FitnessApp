@@ -1,4 +1,4 @@
-import 'package:community_alarm/ui/user/views/signup/model/signup_response.dart';
+import 'package:base_project/ui/user/views/signup/model/signup_response.dart';
 
 class SignupData {
   String? fullName;

@@ -6,14 +6,14 @@
 // **************************************************************************
 
 // ignore_for_file: no_leading_underscores_for_library_prefixes
-import 'package:community_alarm/ui/dashboard/views/dashboard/dashboard_view.dart'
+import 'package:base_project/ui/dashboard/views/dashboard/dashboard_view.dart'
     as _i3;
-import 'package:community_alarm/ui/register/views/register/register_view.dart'
+import 'package:base_project/ui/register/views/register/register_view.dart'
     as _i4;
-import 'package:community_alarm/ui/startup/startup_view.dart' as _i2;
-import 'package:community_alarm/ui/user/views/login/login_view.dart' as _i6;
-import 'package:community_alarm/ui/user/views/signup/signup_view.dart' as _i7;
-import 'package:community_alarm/ui/verify/views/verify/verify_view.dart' as _i5;
+import 'package:base_project/ui/startup/startup_view.dart' as _i2;
+import 'package:base_project/ui/user/views/login/login_view.dart' as _i6;
+import 'package:base_project/ui/user/views/signup/signup_view.dart' as _i7;
+import 'package:base_project/ui/verify/views/verify/verify_view.dart' as _i5;
 import 'package:flutter/material.dart' as _i8;
 import 'package:flutter/material.dart';
 import 'package:stacked/stacked.dart' as _i1;

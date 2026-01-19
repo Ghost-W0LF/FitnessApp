@@ -9,21 +9,21 @@
 // coverage:ignore-file
 
 // ignore_for_file: no_leading_underscores_for_library_prefixes
-import 'package:community_alarm/base/cache_storage_service/cache_storage_service.dart'
+import 'package:base_project/base/cache_storage_service/cache_storage_service.dart'
     as _i596;
-import 'package:community_alarm/base/cache_storage_service/repository/cache_repository_impl.dart'
+import 'package:base_project/base/cache_storage_service/repository/cache_repository_impl.dart'
     as _i527;
-import 'package:community_alarm/base/utils/alice/alice_config.dart' as _i222;
-import 'package:community_alarm/network/dio_service_module.dart' as _i205;
-import 'package:community_alarm/network/network.dart' as _i1057;
-import 'package:community_alarm/ui/user/services/user_service.dart' as _i809;
-import 'package:community_alarm/ui/user/views/change_password/repository/change_password_repository_impl.dart'
+import 'package:base_project/base/utils/alice/alice_config.dart' as _i222;
+import 'package:base_project/network/dio_service_module.dart' as _i205;
+import 'package:base_project/network/network.dart' as _i1057;
+import 'package:base_project/ui/user/services/user_service.dart' as _i809;
+import 'package:base_project/ui/user/views/change_password/repository/change_password_repository_impl.dart'
     as _i329;
-import 'package:community_alarm/ui/user/views/forgot_password/repository/forgot_password_repository_impl.dart'
+import 'package:base_project/ui/user/views/forgot_password/repository/forgot_password_repository_impl.dart'
     as _i767;
-import 'package:community_alarm/ui/user/views/login/repository/login_repository_impl.dart'
+import 'package:base_project/ui/user/views/login/repository/login_repository_impl.dart'
     as _i972;
-import 'package:community_alarm/ui/user/views/signup/repository/signup_repository_impl.dart'
+import 'package:base_project/ui/user/views/signup/repository/signup_repository_impl.dart'
     as _i400;
 import 'package:dio/dio.dart' as _i361;
 import 'package:get_it/get_it.dart' as _i174;

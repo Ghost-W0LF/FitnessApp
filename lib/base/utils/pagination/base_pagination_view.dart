@@ -1,5 +1,5 @@
-import 'package:community_alarm/base/utils/base_stacked_view.dart';
-import 'package:community_alarm/base/utils/pagination/base_pagination_viewmodel.dart';
+import 'package:base_project/base/utils/base_stacked_view.dart';
+import 'package:base_project/base/utils/pagination/base_pagination_viewmodel.dart';
 import 'package:flutter/widgets.dart';
 
 /// A base view for paginated views.

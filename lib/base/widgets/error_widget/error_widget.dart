@@ -1,6 +1,6 @@
-import 'package:community_alarm/base/utils/ui_helper.dart';
-import 'package:community_alarm/base/widgets/buttons/app_button.dart';
-import 'package:community_alarm/base/widgets/text/body_text.dart';
+import 'package:base_project/base/utils/ui_helper.dart';
+import 'package:base_project/base/widgets/buttons/app_button.dart';
+import 'package:base_project/base/widgets/text/body_text.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 

@@ -1,6 +1,7 @@
-import 'package:community_alarm/base/utils/app_theme.dart';
-import 'package:community_alarm/base/utils/ui_helper.dart';
-import 'package:community_alarm/base/widgets/keyboar_hider/keyboard_hider.dart' show KeyboardHider;
+import 'package:base_project/base/utils/app_theme.dart';
+import 'package:base_project/base/utils/ui_helper.dart';
+import 'package:base_project/base/widgets/keyboar_hider/keyboard_hider.dart'
+    show KeyboardHider;
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 

@@ -1,7 +1,7 @@
-import 'package:community_alarm/base/base.dart';
-import 'package:community_alarm/base/utils/alice/alice_config.dart';
-import 'package:community_alarm/network/network.dart';
-import 'package:community_alarm/network/network_interceptor.dart';
+import 'package:base_project/base/base.dart';
+import 'package:base_project/base/utils/alice/alice_config.dart';
+import 'package:base_project/network/network.dart';
+import 'package:base_project/network/network_interceptor.dart';
 import 'package:injectable/injectable.dart';
 
 @module

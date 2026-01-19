@@ -1,4 +1,4 @@
-import 'package:community_alarm/base/utils/app_assets.dart';
+import 'package:base_project/base/utils/app_assets.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/svg.dart';
 

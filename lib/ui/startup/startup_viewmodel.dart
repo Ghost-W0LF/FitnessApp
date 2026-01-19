@@ -1,7 +1,7 @@
-import 'package:community_alarm/app/app.locator.dart';
-import 'package:community_alarm/app/app.router.dart';
-import 'package:community_alarm/base/utils/alice/alice_config.dart';
-import 'package:community_alarm/base/utils/route_helper.dart';
+import 'package:base_project/app/app.locator.dart';
+import 'package:base_project/app/app.router.dart';
+import 'package:base_project/base/utils/alice/alice_config.dart';
+import 'package:base_project/base/utils/route_helper.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:stacked/stacked.dart';
 import 'package:stacked_services/stacked_services.dart';

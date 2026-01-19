@@ -1,4 +1,4 @@
-import 'package:community_alarm/ui/user/views/login/model/login_data.dart';
+import 'package:base_project/ui/user/views/login/model/login_data.dart';
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import 'package:injectable/injectable.dart';
 

@@ -1,7 +1,7 @@
-import 'package:community_alarm/app/app.locator.dart';
-import 'package:community_alarm/base/base.dart';
-import 'package:community_alarm/ui/user/views/change_password/model/change_password_request.dart';
-import 'package:community_alarm/ui/user/views/change_password/repository/change_password_repository_impl.dart';
+import 'package:base_project/app/app.locator.dart';
+import 'package:base_project/base/base.dart';
+import 'package:base_project/ui/user/views/change_password/model/change_password_request.dart';
+import 'package:base_project/ui/user/views/change_password/repository/change_password_repository_impl.dart';
 import 'package:flutter/material.dart';
 import 'package:retrofit/dio.dart';
 

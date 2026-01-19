@@ -1,10 +1,10 @@
-import 'package:community_alarm/app/app.locator.dart';
-import 'package:community_alarm/base/base.dart';
-import 'package:community_alarm/ui/user/services/user_service.dart';
-import 'package:community_alarm/ui/user/views/signup/model/signup_data.dart';
-import 'package:community_alarm/ui/user/views/signup/model/signup_request.dart';
-import 'package:community_alarm/ui/user/views/signup/model/signup_response.dart';
-import 'package:community_alarm/ui/user/views/signup/repository/signup_repository.dart';
+import 'package:base_project/app/app.locator.dart';
+import 'package:base_project/base/base.dart';
+import 'package:base_project/ui/user/services/user_service.dart';
+import 'package:base_project/ui/user/views/signup/model/signup_data.dart';
+import 'package:base_project/ui/user/views/signup/model/signup_request.dart';
+import 'package:base_project/ui/user/views/signup/model/signup_response.dart';
+import 'package:base_project/ui/user/views/signup/repository/signup_repository.dart';
 import 'package:injectable/injectable.dart';
 
 @lazySingleton

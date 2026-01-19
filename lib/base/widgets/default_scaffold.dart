@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:community_alarm/base/utils/ui_helper.dart';
-import 'package:community_alarm/base/widgets/appbar/base_appbar.dart';
+import 'package:base_project/base/utils/ui_helper.dart';
+import 'package:base_project/base/widgets/appbar/base_appbar.dart';
 
 /// Default scaffold widget with left and right padding
 ///

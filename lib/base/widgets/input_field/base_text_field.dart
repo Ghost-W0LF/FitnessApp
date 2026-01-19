@@ -1,6 +1,6 @@
-import 'package:community_alarm/base/utils/app_color.dart';
-import 'package:community_alarm/base/utils/app_theme.dart';
-import 'package:community_alarm/base/utils/ui_helper.dart';
+import 'package:base_project/base/utils/app_color.dart';
+import 'package:base_project/base/utils/app_theme.dart';
+import 'package:base_project/base/utils/ui_helper.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';

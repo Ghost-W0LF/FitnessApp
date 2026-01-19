@@ -1,4 +1,4 @@
-import 'package:community_alarm/ui/user/views/login/model/login_data.dart';
+import 'package:base_project/ui/user/views/login/model/login_data.dart';
 
 abstract class CacheStorageRepository {
   // Future<void> saveLoginResponse(CacheUserModel response);

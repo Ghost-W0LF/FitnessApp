@@ -1,13 +1,13 @@
-import 'package:community_alarm/base/widgets/buttons/primary_button.dart';
-import 'package:community_alarm/base/widgets/input_field/base_text_field.dart';
-import 'package:community_alarm/ui/common/ui_helpers.dart';
-import 'package:community_alarm/ui/user/views/login/view_model/login_viewmodel.dart';
+import 'package:base_project/base/widgets/buttons/primary_button.dart';
+import 'package:base_project/base/widgets/input_field/base_text_field.dart';
+import 'package:base_project/ui/common/ui_helpers.dart';
+import 'package:base_project/ui/user/views/login/view_model/login_viewmodel.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:stacked/stacked.dart';
-import 'package:community_alarm/base/base.dart';
-import 'package:community_alarm/ui/user/views/login/view_model/login_viewmodel.dart';
-import 'package:community_alarm/ui/user/views/login/widgets/forgot_password_and_signup_button_widget.dart';
+import 'package:base_project/base/base.dart';
+import 'package:base_project/ui/user/views/login/view_model/login_viewmodel.dart';
+import 'package:base_project/ui/user/views/login/widgets/forgot_password_and_signup_button_widget.dart';
 
 /// A widget that displays the login form.
 ///

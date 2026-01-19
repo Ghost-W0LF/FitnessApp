@@ -1,4 +1,4 @@
-import 'package:community_alarm/base/utils/app_color.dart';
+import 'package:base_project/base/utils/app_color.dart';
 import 'package:flutter/material.dart';
 
 class LoadingIndicator extends StatelessWidget {

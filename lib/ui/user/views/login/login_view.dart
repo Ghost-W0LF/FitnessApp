@@ -1,9 +1,9 @@
-import 'package:community_alarm/base/widgets/scaffold/base_app_scaffold.dart';
+import 'package:base_project/base/widgets/scaffold/base_app_scaffold.dart';
 import 'package:flutter/material.dart';
-import 'package:community_alarm/base/base.dart';
+import 'package:base_project/base/base.dart';
 
-import 'package:community_alarm/ui/user/views/login/view_model/login_viewmodel.dart';
-import 'package:community_alarm/ui/user/views/login/widgets/login_body_widget.dart';
+import 'package:base_project/ui/user/views/login/view_model/login_viewmodel.dart';
+import 'package:base_project/ui/user/views/login/widgets/login_body_widget.dart';
 
 /// A view that displays the login screen.
 ///

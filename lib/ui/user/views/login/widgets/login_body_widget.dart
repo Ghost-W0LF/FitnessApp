@@ -1,8 +1,8 @@
-import 'package:community_alarm/base/base.dart';
-import 'package:community_alarm/ui/user/views/login/view_model/login_viewmodel.dart';
+import 'package:base_project/base/base.dart';
+import 'package:base_project/ui/user/views/login/view_model/login_viewmodel.dart';
 import 'package:flutter/material.dart';
 import 'package:stacked/stacked.dart';
-import 'package:community_alarm/ui/user/views/login/widgets/login_form_widget.dart';
+import 'package:base_project/ui/user/views/login/widgets/login_form_widget.dart';
 
 /// A widget that provides the body of the login screen.
 ///

@@ -1,5 +1,5 @@
 import 'package:cached_network_image/cached_network_image.dart';
-import 'package:community_alarm/base/utils/app_assets.dart';
+import 'package:base_project/base/utils/app_assets.dart';
 import 'package:flutter/material.dart';
 
 class AppImageWidget extends StatelessWidget {

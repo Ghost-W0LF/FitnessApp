@@ -1,4 +1,4 @@
-import 'package:community_alarm/base/base.dart';
+import 'package:base_project/base/base.dart';
 
 class ApiErrorUtils {
   /// Parse [Exception] to [ApiError]

@@ -1,4 +1,4 @@
-import 'package:community_alarm/network/network.dart';
+import 'package:base_project/network/network.dart';
 import 'package:injectable/injectable.dart';
 
 part '{{modulename}}_service.g.dart';

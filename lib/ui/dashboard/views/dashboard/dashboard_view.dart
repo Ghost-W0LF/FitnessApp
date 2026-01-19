@@ -1,9 +1,9 @@
-import 'package:community_alarm/base/base.dart';
-import 'package:community_alarm/base/widgets/appbar/base_appbar.dart';
-import 'package:community_alarm/base/widgets/buttons/primary_button.dart';
-import 'package:community_alarm/base/widgets/default_scaffold.dart';
-import 'package:community_alarm/base/widgets/text/title_text.dart';
-import 'package:community_alarm/ui/common/ui_helpers.dart';
+import 'package:base_project/base/base.dart';
+import 'package:base_project/base/widgets/appbar/base_appbar.dart';
+import 'package:base_project/base/widgets/buttons/primary_button.dart';
+import 'package:base_project/base/widgets/default_scaffold.dart';
+import 'package:base_project/base/widgets/text/title_text.dart';
+import 'package:base_project/ui/common/ui_helpers.dart';
 import 'package:flutter/material.dart';
 
 import 'view_model/dashboard_viewmodel.dart';

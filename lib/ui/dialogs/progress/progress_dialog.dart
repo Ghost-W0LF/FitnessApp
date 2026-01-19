@@ -1,5 +1,5 @@
-import 'package:community_alarm/base/base.dart';
-import 'package:community_alarm/ui/dialogs/progress/progress_dialog_model.dart';
+import 'package:base_project/base/base.dart';
+import 'package:base_project/ui/dialogs/progress/progress_dialog_model.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 

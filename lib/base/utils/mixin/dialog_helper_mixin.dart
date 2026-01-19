@@ -1,6 +1,6 @@
-import 'package:community_alarm/app/app.dialogs.dart';
-import 'package:community_alarm/app/app.locator.dart';
-import 'package:community_alarm/base/utils/route_helper.dart';
+import 'package:base_project/app/app.dialogs.dart';
+import 'package:base_project/app/app.locator.dart';
+import 'package:base_project/base/utils/route_helper.dart';
 import 'package:stacked_services/stacked_services.dart';
 
 /// Helper mixin for showing dialogs

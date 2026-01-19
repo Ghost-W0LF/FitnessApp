@@ -1,7 +1,7 @@
-import 'package:community_alarm/app/app.locator.dart';
-import 'package:community_alarm/base/base.dart';
-import 'package:community_alarm/ui/user/views/login/model/login_data.dart';
-import 'package:community_alarm/ui/user/views/login/repository/login_repository_impl.dart';
+import 'package:base_project/app/app.locator.dart';
+import 'package:base_project/base/base.dart';
+import 'package:base_project/ui/user/views/login/model/login_data.dart';
+import 'package:base_project/ui/user/views/login/repository/login_repository_impl.dart';
 import 'package:flutter/material.dart';
 
 /// ViewModel for the LoginView.

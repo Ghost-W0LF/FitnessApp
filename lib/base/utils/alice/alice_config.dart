@@ -1,4 +1,4 @@
-import 'package:community_alarm/network/network.dart';
+import 'package:base_project/network/network.dart';
 import 'package:flutter_alice/alice.dart';
 import 'package:injectable/injectable.dart';
 import 'package:stacked_services/stacked_services.dart';
