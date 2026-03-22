@@ -1,0 +1,63 @@
+---
+alwaysApply: true
+---
+## Stack
+
+- Views: `StackedView<T>` or `BaseStackedView<T>` (`lib/base/utils/base_stacked_view.dart`).
+- ViewModels: extend `BaseAppViewModel` (`lib/base/utils/base_app_viewmodel.dart`) for screens with shared app behavior (status, dialogs, logging).
+
+## Naming — file and primary type
+
+- Dart files: `snake_case.dart`.
+- **One primary public class per file**; its PascalCase name matches the file stem (e.g. `register_view.dart` → `RegisterView`, `register_viewmodel.dart` → `RegisterViewModel`).
+- New folder names: **snake_case** (do not add new `camelCase` feature folders).
+
+## MVVM responsibilities
+
+- **View** (`*View`): UI only — `builder` body, read state from `viewModel`, call viewModel methods on user actions. **No API calls, no repository usage, no business rules** in the view.
+- **ViewModel** (`*ViewModel`): state, `notifyListeners` / `setStatus`, navigation and dialog/bottom-sheet triggers via `stacked_services`, orchestration of repositories and services.
+
+Prefer **`BaseStackedView<SomeViewModel>`** with `viewModelBuilder` for new screens (matches Mason bricks and most of the app). Use `StackedView` directly only when mirroring an existing file’s pattern.
+
+## Feature folder layout
+
+**Preferred for new code** (Mason-aligned): under `lib/ui/<area>/views/<feature>/`
+
+- `<feature>_view.dart` — screen widget
+- `view_model/<feature>_viewmodel.dart` — view model
+- `widgets/` — feature-specific widgets (often `*_widget.dart`)
+- `model/` or `models/` — request/response DTOs
+- `repository/` — `*Repository` + `*_repository_impl.dart` when using the repository pattern
+
+**Legacy:** some screens keep `*_viewmodel.dart` next to `*_view.dart` (e.g. home). **Do not relocate** unless a dedicated refactor; match the surrounding folder when editing.
+
+## Dialogs and bottom sheets
+
+- Dialogs: `*Dialog` + `*DialogModel` in `lib/ui/dialogs/...`
+- Sheets: `*Sheet` + `*SheetModel` in `lib/ui/bottom_sheets/...`
+
+## Shared code
+
+- Reusable widgets and app-wide utilities: `lib/base/` (e.g. `lib/base/widgets/`).
+- HTTP client and interceptors: `lib/network/`.
+- App wiring (locator, router): `lib/app/`.
+- Generated l10n: `lib/generated/`.
+
+## Examples
+
+```dart
+// BAD — API in the view
+onPressed: () async {
+  final data = await dio.get('/api/foo');
+}
+```
+
+```dart
+// GOOD — View delegates to ViewModel; ViewModel uses repository/service
+onPressed: () => viewModel.loadFoo(),
+```
+
+```dart
+// GOOD — view file imports view model from subfolder (new layout)
+import 'view_model/register_viewmodel.dart';
+```
